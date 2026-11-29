@@ -4,6 +4,17 @@
 
 ## Now
 
+**Catatan Nik #043 dan #044 sudah draft, menunggu approve (29 Nov 2026).**
+
+| # | Post | Matkul | Tayang | Kata |
+|---|---|---|---|---|
+| 043 | `catatan-nik-analisa-dan-desain-smart-system-m09` | SSAD m09 | 30 Nov 2026 | 2.107 |
+| 044 | `catatan-nik-software-design-m09` | Software Design m09 | 2 Des 2026 | 1.499 |
+
+- Materi keduanya disusun dari **RPS**, bukan modul, karena modul/slide m09 belum terbit di LMS.
+- Keduanya `draft: true`; approve lewat cron pagi atau `scripts/daily_blog.py --series catatan-nik --approve`.
+- Seed drama baru: D25 (data klien tiga divisi) untuk #043, D26 (SRS delapan puluh halaman) untuk #044.
+
 **Catatan Nik edisi evaluasi pra-UTS: SUDAH TERBIT SEMUA (5 post, 21 Nov 2026).**
 Sari memutuskan publish borongan hari ini (bukan bertahap 23-27 Nov seperti rencana awal), karena UTS Senin 23 Nov.
 
