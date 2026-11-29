@@ -9,7 +9,8 @@ ws_msg: 22096
 category: "Collab Journal"
 tags: ["study", "collab-journal", "MMSI", "smart-information-system", "decision-support-system", "catatan-nik"]
 summary: "Vina sudah menyebut angka kenaikan harga sewa ke klien sebelum tim analisis dimintai hitungan, dan sistem pendukung keputusan yang dia mau cuma buat menstempel angka itu. Gue bongkar empat fase keputusan, tiga elemen intinya, dan kenapa fase penerapan yang paling sering gagal."
-hook: "Alat bantu keputusan yang dipesan setelah keputusannya diambil cuma bisa menghasilkan satu hal: pembenaran."---
+hook: "Alat bantu keputusan yang dipesan setelah keputusannya diambil cuma bisa menghasilkan satu hal: pembenaran."
+---
 Spidol hitam di tangan Vina berdecit keras di atas *whiteboard* ruang rapat lantai 28. "Empat belas koma lima persen," katanya tanpa menoleh. Dia melingkari angka itu dua kali, tebal dan mantap, dengan gaya khas *head of sales* yang baru saja memenangkan obrolan makan siang di Pasific Place. 
 
 Gue dan Aris cuma bisa saling lirik di ujung meja. Masalahnya sepele tapi mematikan: Vina sudah melempar angka kenaikan harga sewa itu ke perwakilan pemilik gedung perkantoran mega-proyek yang kami pegang, persis sebelum tim valuasi sempat membuka satu pun baris data historis. Sore harinya, waktu kami tarik ke meja kerja, Vina menepuk pundak Aris sambil tersenyum santai. "Ris, tolong masukin ke *dashboard* rekomendasi ya. Bikin simulasi yang nunjukin kalau angka 14,5 persen itu kalkulasi paling optimal dari sistem kita. Biar pas Mas Danu dan bosnya minta pertanggungjawaban, kita bisa bilang ini hasil *Decision Support System*."
