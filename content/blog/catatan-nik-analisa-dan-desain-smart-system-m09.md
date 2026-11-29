@@ -1,14 +1,14 @@
 ---
 title: "Catatan Nik: Flashdisk Keramat, Empat Belas Excel, dan Ilusi Model Cepat"
-subtitle: "Vina sudah janji dashboard prediksi dua minggu ke klien, padahal isi flashdisknya empat belas file Excel yang satuan luasnya saja belum sepakat."
+subtitle: "Vina udah janjiin dashboard prediksi dua minggu ke klien, dan gue cuma punya empat belas file Excel yang satuan luasnya aja belum sepakat."
 type: blog
 date: 2026-11-30T05:00:00+07:00
 draft: true
 ws_chat: 1761
-ws_msg: 22081
+ws_msg: 22105
 category: "Collab Journal"
 tags: ["study", "collab-journal", "MMSI", "analisa-dan-desain-smart-system", "analisis-data", "catatan-nik"]
-summary: "Gue dan Aris dapat proyek prediksi penyewa yang berisiko menunggak dari arsip kontrak sepuluh tahun. Masalahnya bukan algoritma, tapi kolom luas yang campur meter dan square feet, tanggal yang punya dua arti, dan label langka yang bikin akurasi sembilan puluh delapan persen jadi angka kosong."
+summary: "Gue dan Aris dapat proyek prediksi penyewa yang berisiko menunggak dari arsip kontrak lima tahun. Masalahnya bukan algoritma, tapi kolom luas yang campur meter dan square feet, tanggal yang punya dua arti, dan label langka yang bikin akurasi sembilan puluh delapan persen jadi angka kosong."
 hook: "Sebelum sempat memilih algoritma, gue harus bilang ke Vina bahwa data yang dia banggakan itu belum bisa dipakai buat apa pun."
 ---
 Ruang rapat lantai 28 SCBD mendadak tegang jam sembilan pagi tadi. Vina melempar sebuah *flashdisk* logam ke atas meja kaca sampai bunyinya berdenting nyaring, lalu menatap gue dan Aris dengan senyum penuh kemenangan. Dia baru saja kembali dari pertemuan sarapan bersama manajemen puncak salah satu pemilik gedung perkantoran terbesar di koridor Sudirman. Kata Vina, klien sudah menyerahkan seluruh data historis penyewa dari tiga divisi berbeda. Vina bahkan sudah terlanjur berjanji kepada jajaran direksi klien bahwa dalam dua minggu ke depan, tim konsultan kami bakal mendemonstrasikan *dashboard machine learning* canggih untuk memprediksi penyewa mana saja yang berisiko menunggak pembayaran sewa ruang kantor dan biaya layanan operasional. Tanpa basa-basi, Vina langsung menodong gue, meminta rekomendasi algoritma apa yang paling mutakhir untuk segera dijalankan Aris siang ini juga, apakah *Random Forest*, *XGBoost*, atau sekalian *neural network*.
@@ -39,7 +39,7 @@ Dampaknya sangat berbahaya bagi reputasi konsultan kami. Model yang mengalami ke
 
 Bentuk kebocoran data kedua yang gue wanti-wanti ke Aris berkaitan dengan metodologi rekayasa data. Aris sempat berencana melakukan normalisasi nilai sewa dan imputasi data kosong terhadap seluruh kumpulan data sekaligus sebelum membaginya menjadi data latih dan data uji. Gue ingatkan dia bahwa menghitung parameter skala seperti rata-rata dan deviasi standar dari seluruh populasi data sebelum pembagian *train-test split* juga merupakan bentuk kebocoran informasi. Informasi statistik dari data uji secara tidak sadar telah merembes masuk ke dalam proses pembelajaran data latih. Aturan integritas data kami sangat tegas dan tidak bisa ditawar: jika suatu variabel atau parameter statistik belum ada dan belum diketahui di meja operasional manajemen aset pada hari keputusan preventif harus diambil, informasi tersebut haram hukumnya menyentuh proses pelatihan model.
 
-Fitur turunan memang bisa dibuat lewat *feature engineering* yang sahih secara waktu, misalnya menghitung rasio luas ruangan per karyawan berdasarkan izin akses kartu gedung, tren volume keluhan fasilitas pendingin udara selama enam bulan terakhir, atau rasio nilai sewa terhadap harga pasar wajar gedung perkantoran di kawasan segitiga emas Jakarta. Kita juga bisa memanfaatkan teknik reduksi dimensi seperti analisis komponen utama atau seleksi fitur berbasis korelasi untuk memangkas puluhan variabel yang tumpang tindih agar model akhir tetap bisa dijelaskan secara transparan kepada pemilik gedung. Akan tetapi, semua rekayasa tersebut wajib dihitung secara ketat hanya menggunakan data historis yang tersedia sebelum periode evaluasi berjalan.
+Fitur turunan memang bisa dibuat lewat *feature engineering* yang sahih secara waktu, misalnya menghitung rasio luas ruangan per karyawan berdasarkan izin akses kartu gedung, tren volume keluhan fasilitas pendingin udara selama enam bulan terakhir, atau rasio nilai sewa terhadap harga pasar wajar gedung perkantoran di kawasan segitiga emas Jakarta. Gue juga bisa memanfaatkan teknik reduksi dimensi seperti analisis komponen utama atau seleksi fitur berbasis korelasi untuk memangkas puluhan variabel yang tumpang tindih agar model akhir tetap bisa dijelaskan secara transparan kepada pemilik gedung. Akan tetapi, semua rekayasa tersebut wajib dihitung secara ketat hanya menggunakan data historis yang tersedia sebelum periode evaluasi berjalan.
 
 ---
 
