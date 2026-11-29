@@ -59,6 +59,7 @@ Situs sekarang di **https://sarinursita.my.id** (GitHub Pages, workflow `deploy.
 
 ## Last session
 
+- 2026-11-29 · wiz · Catatan Nik #043 (SSAD m09) dan #044 (SD m09) draft, materi dari RPS karena modul belum terbit
 - 2026-11-22 · wiz · batch Catatan Nik bagian B (Rab–Kam 25–26 Nov): materi m08 tidak ada (pekan UTS), slot tertutup edisi evaluasi #039/#040, nol post baru
 - 2026-11-22 · wiz · batch Catatan Nik Sen-Sel: slot 23-24 Nov sudah tertutup edisi evaluasi pra-UTS yang tayang 21 Nov (nol post baru); POST-LOG #037-#041 disamakan jadi `tayang`
 - 2026-11-21 · wiz · 5 catatan Nik evaluasi pra-UTS terbit sekaligus (SSAD/IAI/SD/SIS/Metpen), tautan dari halaman matkul msi-study disambungkan
