@@ -4,9 +4,20 @@
 
 ## Now
 
-**Ian's Notebook Ep025 TAYANG 30 Nov 2026 09:18 WIB** — `ians-notebook-025-satu-ide-per-slide`
-(1.438 kata, versi WS chat 1756/msg 22062). https://sarinursita.my.id/blog/ians-notebook-025-satu-ide-per-slide/
-Antrean berikutnya masih `draft: true`: Ep026 (2 Des, tipografi), Ep027 (4 Des, hook pembuka kelas).
+**Ian's Notebook: antrean draft terisi sampai 11 Des 2026.** Batch 028-030 di-generate 30 Nov
+(chat 1777/1778/1779, model `gemini/models/gemini-3.6-flash`), semuanya `draft: true` dan menunggu
+approve Sari lewat link WS pagi. Ep025 tayang 30 Nov 09:18 WIB (1.438 kata).
+
+| Ep | Post | Tayang | Kata |
+|---|---|---|---|
+| 026 | `ians-notebook-026-tipografi-readability` | 2 Des | 1.456 |
+| 027 | `ians-notebook-027-hook-pembuka-kelas` | 4 Des | 1.288 |
+| 028 | `ians-notebook-028-caption-wajib-aksesibilitas` | 7 Des | 1.327 |
+| 029 | `ians-notebook-029-lulus-kompeten-bukan-selesai-modul` | 9 Des | 1.365 |
+| 030 | `ians-notebook-030-silabus-satu-halaman-rps-d1` | 11 Des | 1.229 |
+
+- Batch berikutnya = Ep031 (SKKNI), Ep032, Ep033; jadwal 14/16/18 Des.
+- Kevin dipakai 3 post hampir berurutan (026, 028, 029) — di 030 dokumennya dipindah ke Ian sendiri.
 
 **Catatan Nik #043 dan #044 sudah draft, menunggu approve (29 Nov 2026).**
 
@@ -63,6 +74,7 @@ Situs sekarang di **https://sarinursita.my.id** (GitHub Pages, workflow `deploy.
 
 ## Last session
 
+- 2026-11-30 · wiz · batch Ian Ep028-030 draft (caption WCAG, CBT/KKNI L2, silabus 1 halaman + RPS D1), semua nunggu approve
 - 2026-11-29 · wiz · Catatan Nik #043 (SSAD m09) dan #044 (SD m09) draft, materi dari RPS karena modul belum terbit
 - 2026-11-22 · wiz · batch Catatan Nik bagian B (Rab–Kam 25–26 Nov): materi m08 tidak ada (pekan UTS), slot tertutup edisi evaluasi #039/#040, nol post baru
 - 2026-11-22 · wiz · batch Catatan Nik Sen-Sel: slot 23-24 Nov sudah tertutup edisi evaluasi pra-UTS yang tayang 21 Nov (nol post baru); POST-LOG #037-#041 disamakan jadi `tayang`
