@@ -4,6 +4,10 @@
 
 ## Now
 
+**Ian's Notebook Ep025 TAYANG 30 Nov 2026 09:18 WIB** — `ians-notebook-025-satu-ide-per-slide`
+(1.438 kata, versi WS chat 1756/msg 22062). https://sarinursita.my.id/blog/ians-notebook-025-satu-ide-per-slide/
+Antrean berikutnya masih `draft: true`: Ep026 (2 Des, tipografi), Ep027 (4 Des, hook pembuka kelas).
+
 **Catatan Nik #043 dan #044 sudah draft, menunggu approve (29 Nov 2026).**
 
 | # | Post | Matkul | Tayang | Kata |
