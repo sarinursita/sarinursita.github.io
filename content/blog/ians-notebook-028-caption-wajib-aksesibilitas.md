@@ -26,7 +26,7 @@ Gua langsung panggil Kevin detik itu juga. Pas ditegur, si Kevin malah bilang, "
 
 *Cuk, temenan.* Gua pengen tak-slepet pake kabel HDMI rasanya. 
 
-Nih ya Sar, ini kesalahan fatal yang sering banget dilakukan sama *content creator*, *learning designer* karbitan, bahkan pengajar online. Mereka mikir *caption* atau teks terjemahan itu cuma bonus visual tambahan. Pajangan. Fitur opsional yang dipasang lek lagi sempet, atau diserahin bulat-bulat ke algoritma mesin yang ngaco. 
+Nih ya Sar, ini kesalahan fatal yang sering banget dilakukan sama *content creator*, *learning designer* karbitan, bahkan pengajar online. Mereka mikir *caption* atau teks terjemahan itu cuma bonus visual tambahan. Pajangan. Fitur opsional yang dipasang kalau lagi sempet, atau diserahin bulat-bulat ke algoritma mesin yang ngaco. 
 
 Padahal dalam dunia *Instructional Design* dan prinsip aksesibilitas WCAG (*Web Content Accessibility Guidelines*), **caption itu syarat mutlak, dudu hiasan.**
 
@@ -38,7 +38,7 @@ Banyak orang mikir, "Kan YouTube sama Zoom udah punya *auto-caption* otomatis, Y
 
 Iya, bener ada. Tapi algoritma *speech-to-text* itu tetep mesin. Mesin itu gak paham konteks, gak paham *jargon* teknis, dan paling anti sama aksen lokal atau istilah *coding*. 
 
-Bayangin lek anak-anak di kelas Minecraft atau *creative coding* lu di Cerivitas lagi nonton video tutorial lu. Lu lagi ngomong *"Redstone repeater"*, tapi *auto-caption* YouTube menerjemahkannya dadi *"Restoran keripik"*. Atau lu lagi jelasin sintaks *"If-Else loop"*, dadi *"Email luus"*. 
+Bayangin kalau anak-anak di kelas Minecraft atau *creative coding* lu di Cerivitas lagi nonton video tutorial lu. Lu lagi ngomong *"Redstone repeater"*, tapi *auto-caption* YouTube menerjemahkannya dadi *"Restoran keripik"*. Atau lu lagi jelasin sintaks *"If-Else loop"*, dadi *"Email luus"*. 
 
 Bocah SD yang lagi serius belajar bakalan bingung setengah mati! Bukannya makin paham materi, fokus mereka malah buyar gara-gara sibuk mencerna kalimat ngaco di layar. 
 
@@ -54,7 +54,7 @@ Eits, ojok salah. Ini jebakan pemikiran yang sering banget bikin orang abai sama
 
 Coba lu bayangin dua skenario riil ini di rumah peserta kelas lu:
 
-1. **Skenario Lingkungan Bising/Senyap**: Seorang anak kelas 5 SD lagi ikut kelas proyek *coding* lu di ruang tamu rumahnya. Di sebelah dia, ibunya lagi rapat Zoom kantor, dan adiknya lagi nangis. Si anak terpaksa matiin suara HP atau pasang *volume* paling kecil biar gak ngganggu ibunya. Lek video lu gak ada *caption* yang akurat, gimana dia bisa paham alur logika blok *coding*-nya?
+1. **Skenario Lingkungan Bising/Senyap**: Seorang anak kelas 5 SD lagi ikut kelas proyek *coding* lu di ruang tamu rumahnya. Di sebelah dia, ibunya lagi rapat Zoom kantor, dan adiknya lagi nangis. Si anak terpaksa matiin suara HP atau pasang *volume* paling kecil biar gak ngganggu ibunya. Kalau video lu gak ada *caption* yang akurat, gimana dia bisa paham alur logika blok *coding*-nya?
 2. **Teori Dual Coding (Paivio)**: Otak manusia itu memproses informasi lewat dua jalur terpisah: visual dan audio. Pas seorang anak ngerungu suara lu *sekaligus* moco teks *caption* yang sinkron di layar, memori kerja (*working memory*) mereka terstimulasi dari dua arah. Ini ningkatin pemahaman (*comprehension*) secara drastis, terutama buat anak-anak yang punya kecenderungan *audio-processing delay* atau anak-anak yang visual learner.
 
 Bahkan di kelas *public speaking* weekend gua sendiri yang isinya orang dewasa, gua selalu wajibin materi rekaman video latihan punya *subtitle* atau teks terjemahan yang bener. 
@@ -72,7 +72,7 @@ Biar lu gak bingung misahin mana *caption*, mana transkrip, dan gimana aplikasin
 ### 1. Captions (Closed Captions / CC)
 Teks yang muncul berbarengan sama audio (sinkron). Bukan cuma nulis kata-kata yang diucapin, tapi juga ngasih tahu efek suara penting kalau ada (misal: *[suara ledakan TNT]* atau *[musik latar berorientasi cepat]*). 
 
-*Catatan penting*: Lek lu pake *auto-caption* YouTube atau platform video lain, lu **wajib** *download* file SRT-nya, edit manual kata-kata yang salah spell (terutama istilah *coding* dan Minecraft), baru *upload* ulang. Jangan dibiarin mentah!
+*Catatan penting*: Kalau lu pake *auto-caption* YouTube atau platform video lain, lu **wajib** *download* file SRT-nya, edit manual kata-kata yang salah spell (terutama istilah *coding* dan Minecraft), baru *upload* ulang. Jangan dibiarin mentah!
 
 ### 2. Transkrip Lengkap (*Full Transcript*)
 Ini dokumen teks utuh yang isinya seluruh percakapan dan narasi dari video, disediain secara terpisah (misal format PDF atau teks di halaman web). 
@@ -80,7 +80,7 @@ Ini dokumen teks utuh yang isinya seluruh percakapan dan narasi dari video, dise
 Fungsinya buat apa? Buat anak yang koneksi internetnya lemot banget sampai gak sanggup muter video resolusi tinggi, atau buat anak yang pengen *search* cepat kata kunci materi tanpa harus *scrubbing* maju-mundur di *timeline* video. Transkrip ini juga ramah banget buat pembaca layar (*screen reader*).
 
 ### 3. Kontras Visual Teks (*Visual Contrast*)
-Percuma lu kasih *caption* lek warna teksnya abu-abu muda di atas latar belakang pasir pantai warna krem. Mata anak-anak bisa kelilipan, persis kayak kelakuan si Kevin yang pernah dibantai Mas Hendra gara-gara font oranye pastel minggu lalu!
+Percuma lu kasih *caption* kalau warna teksnya abu-abu muda di atas latar belakang pasir pantai warna krem. Mata anak-anak bisa kelilipan, persis kayak kelakuan si Kevin yang pernah dibantai Mas Hendra gara-gara font oranye pastel minggu lalu!
 
 Sesuai WCAG 1.4.3, kontras antara teks *caption* dengan latar belakangnya harus punya rasio minimal **4.5:1**. Cara paling aman? Pake teks warna putih dengan *box background* hitam semi-transparan di belakang teksnya. Rasio dapet, legibilitas aman di layar HP kentang sekalipun.
 
@@ -96,7 +96,7 @@ Ini cara praktis yang selalu gua pake di kelas *public speaking* gua dan gua ter
 2. **Audit 5 Menit (Cari Term Khusus)**: Lu gak perlu pelototin tiap kata. Lu cukup *search* atau perhatiin istilah-istilah khusus yang biasanya dirusak sama mesin. Kalau di kelas lu: kata *Minecraft*, *Redstone*, *Scratch*, *Python*, *Canva*, *Variable*, *Loop*. Pembetulan istilah teknis ini yang paling krusial.
 3. **Set Latar Hitam (Black Container)**: Pastiin pengatur tampilan *caption* lu pake latar belakang kotak hitam pekat atau 80% *opacity*. Ini ngilangin masalah kontras warna di area video yang berubah-ubah.
 
-Pas kemarin si Kevin gua paksa duduk buat ngedit ulang *caption* video logistik semen itu, dia baru sadar lek ada hampir 14 istilah teknik inventaris yang salah ketik total. Coba lek itu beneran dikirim ke Pak Wijaya tanpa diedit? Bisa-bisa buruh gudangnya semen salah menata palet gara-gara ngebaca *caption* ngaco!
+Pas kemarin si Kevin gua paksa duduk buat ngedit ulang *caption* video logistik semen itu, dia baru sadar kalau ada hampir 14 istilah teknik inventaris yang salah ketik total. Coba kalau itu beneran dikirim ke Pak Wijaya tanpa diedit? Bisa-bisa buruh gudangnya semen salah menata palet gara-gara ngebaca *caption* ngaco!
 
 Mas Hendra cuma lewat di belakang meja Kevin pas dialih-bahasakan ulang, terus nyeletuk pelan: "Nah gitu, Yan. Biar Pak Wijaya gak bingung bedain semen sama pelet." 
 
