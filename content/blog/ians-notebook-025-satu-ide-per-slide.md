@@ -2,8 +2,8 @@
 title: "Ian's Notebook: Slide Penuh Teks Bikin Kepala Anak Meledak, Kenapa Lu Harus Terapin Aturan 1 Ide per Slide"
 subtitle: "Mas Hendra cuma butuh satu pertanyaan buat bikin junior gua berhenti nge-share screen, dan gua ketawa paling kencang sebelum sadar slide kelas gua sendiri dulu juga sepadat itu."
 type: blog
-date: 2026-11-30T05:00:00+07:00
-draft: true
+date: 2026-11-30T09:18:40.540097+07:00
+draft: false
 ws_chat: 1756
 ws_msg: 22062
 category: "Collab Journal"
