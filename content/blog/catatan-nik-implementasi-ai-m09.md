@@ -15,7 +15,7 @@ Layar monitor kedua gue sore ini isinya baris ke-1.402 dari sebuah *spreadsheet*
 
 Aris duduk di seberang meja gue di kantor lantai 28 SCBD, mukanya udah kusut banget kayak kertas tisu kena tumpahan kopi. Di samping laptopnya, ada coretan spidol di papan tulis kecil: *Sentiment Analysis Pipeline for Client Retention*. Ide ini awalnya meletup dari Vina. Minggu lalu, Vina dengan senyum lebarnya yang khas orang *business development* bilang di depan manajemen kalau tim kami lagi menyiapkan *AI-driven sentiment engine* buat membaca ribuan ulasan penyewa gedung komersial kami. Vina butuh satu metrik manis buat bahan jualan ke calon investor: tingkat kepuasan tenant berbasis *machine learning*.
 
-Masalahnya, beban eksekusi jatuh ke pundak Aris. Dan Aris, dengan segala kepolosan analis junior yang baru beberapa bulan megang data hidup, langsung menelan mentah-mentah arsip ulasan lima tahun terakhir. Termasuk tumpukan data peninggalan era Bram yang formatnya berantakan dan nggak pernah dibersihkan sama sekali. 
+Masalahnya, beban eksekusi jatuh ke pundak Aris. Dan Aris, dengan segala kepolosan analis junior yang belum genap dua bulan megang data hidup, langsung menelan mentah-mentah arsip ulasan lima tahun terakhir. Termasuk tumpukan data peninggalan era Bram yang formatnya berantakan dan nggak pernah dibersihkan sama sekali. 
 
 Aris sempat bangga karena model yang dia latih di laptopnya menghasilkan akurasi sembilan puluh persen saat evaluasi awal. Tapi begitu diuji pakai ulasan penyewa bulan ini, hasil prediksinya berantakan total. Keluhan soal kebocoran pipa dan lift macet malah diklasifikasikan sebagai sentimen positif cuma gara-gara ada kata "ramah" dan bintang tiga.
 
@@ -61,7 +61,7 @@ Tapi Aris belum puas. Dia mencoba *Support Vector Machine* atau SVM dengan kerne
 
 Di atas kertas, SVM kelihatan seperti pemenang mutlak. Aris hampir saja mematenkan model SVM ini ke dalam laporan buat deck presentasi Vina. Tapi gue tahan tangannya.
 
-Gue ingatkan dia pada prinsip fundamental yang gue pelajari di kelas implementasi AI: *No Free Lunch theorem*. Nggak ada satu model tunggal yang secara universal selalu paling unggul untuk segala jenis distribusi data. Skor F1 0,91 milik SVM itu diperoleh dari data latih dan uji yang labelnya ditarik otomatis dari bintang ulasan klien masa lalu.
+Gue ingatkan dia pada prinsip fundamental yang gue pelajari di kelas minggu ini: *No Free Lunch theorem*. Nggak ada satu model tunggal yang secara universal selalu paling unggul untuk segala jenis distribusi data. Skor F1 0,91 milik SVM itu diperoleh dari data latih dan uji yang labelnya ditarik otomatis dari bintang ulasan klien masa lalu.
 
 Di sinilah letak jebakannya. Rating bintang adalah label yang bias. Banyak penyewa gedung kami yang orang Indonesia asli bersikap sungkan. Mereka ngasih bintang 4 atau 3 karena menghargai satpam atau agen lapangan, padahal isi teks ulasannya penuh sumpah serapah soal eskalator mati dan toilet kotor. Begitu model SVM yang kelihatannya superior itu diuji dengan data ulasan baru yang belum pernah dilihat sebelumnya, angka presisi untuk mendeteksi komplain anjlok parah. Modelnya tertipu oleh korelasi palsu antara kata-kata sopan dengan label bintang tinggi.
 
