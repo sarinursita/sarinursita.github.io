@@ -2,8 +2,8 @@
 title: "Catatan Nik: Flashdisk Keramat, Empat Belas Excel, dan Ilusi Model Cepat"
 subtitle: "Vina udah janjiin dashboard prediksi dua minggu ke klien, dan gue cuma punya empat belas file Excel yang satuan luasnya aja belum sepakat."
 type: blog
-date: 2026-11-30T05:00:00+07:00
-draft: true
+date: 2026-11-30T09:21:43.014681+07:00
+draft: false
 ws_chat: 1761
 ws_msg: 22105
 category: "Collab Journal"
@@ -11,6 +11,7 @@ tags: ["study", "collab-journal", "MMSI", "analisa-dan-desain-smart-system", "an
 summary: "Gue dan Aris dapat proyek prediksi penyewa yang berisiko menunggak dari arsip kontrak lima tahun. Masalahnya bukan algoritma, tapi kolom luas yang campur meter dan square feet, tanggal yang punya dua arti, dan label langka yang bikin akurasi sembilan puluh delapan persen jadi angka kosong."
 hook: "Sebelum sempat memilih algoritma, gue harus bilang ke Vina bahwa data yang dia banggakan itu belum bisa dipakai buat apa pun."
 ---
+
 Ruang rapat lantai 28 SCBD mendadak tegang jam sembilan pagi tadi. Vina melempar sebuah *flashdisk* logam ke atas meja kaca sampai bunyinya berdenting nyaring, lalu menatap gue dan Aris dengan senyum penuh kemenangan. Dia baru saja kembali dari pertemuan sarapan bersama manajemen puncak salah satu pemilik gedung perkantoran terbesar di koridor Sudirman. Kata Vina, klien sudah menyerahkan seluruh data historis penyewa dari tiga divisi berbeda. Vina bahkan sudah terlanjur berjanji kepada jajaran direksi klien bahwa dalam dua minggu ke depan, tim konsultan kami bakal mendemonstrasikan *dashboard machine learning* canggih untuk memprediksi penyewa mana saja yang berisiko menunggak pembayaran sewa ruang kantor dan biaya layanan operasional. Tanpa basa-basi, Vina langsung menodong gue, meminta rekomendasi algoritma apa yang paling mutakhir untuk segera dijalankan Aris siang ini juga, apakah *Random Forest*, *XGBoost*, atau sekalian *neural network*.
 
 Gue tidak langsung menjawab. Aris yang duduk di sebelah gue sudah bersiap membuka laptopnya, tampak bersemangat menyambut tumpukan data itu. Namun, firasat gue berkata lain. Ketika gue menancapkan benda itu ke laptop dan mengekstrak isinya, harapan Vina langsung berbenturan keras dengan kenyataan pahit di lapangan. Di dalam *flashdisk* itu tidak ada basis data terpadu yang terstruktur rapi. Yang ada hanyalah empat belas berkas lembar kerja terpisah kiriman tiga divisi berbeda: Divisi *Leasing*, Divisi *Property Management*, dan Divisi Pengelola Keuangan Gedung. Isinya kacau balau. Gue melihat ada satu nama gedung perkantoran yang ditulis dengan empat variasi berbeda, format tanggal yang saling bertabrakan, kolom nilai sewa kosong melompong di belasan persen baris, kontrak sewa ganda akibat addendum perluasan lantai yang dicatat serampangan, dan sama sekali tidak ada selembar pun kamus data. Di titik itu, gue tahu kami sedang berdiri di bibir jurang bencana analitika kalau kami menuruti nafsu Vina untuk langsung melompat memilih algoritma.
