@@ -57,6 +57,6 @@ Kalaupun nanti pengembang memakai pendekatan *Agile*, konsep dasar ini tetap ber
 
 Aris sekarang sedang sibuk mengirimkan undangan kalender untuk sesi validasi dua jam bersama tim operasional lapangan dan penguji sistem besok pagi. Vina sudah kembali ke ruangannya sambil membawa berkas perjanjian sewa lantai lain, meninggalkan gue dengan tumpukan catatan teknis yang harus segera gue rapikan sebelum jam kantor selesai.
 
-Semoga catatan lapangan ini berguna buat bahan diskusi kelompok kita minggu ini, Sar. Mari kita buktikan teori rekayasa perangkat lunak bukan sekadar hafalan ujian di atas kertas.
+Kalau lo nanti ketemu dokumen tebal yang minta ditandatangani buru-buru, cek dulu apakah ada kriteria penerimaannya. Teori rekayasa perangkat lunak cuma berguna kalau dipakai buat nahan tangan orang, bukan buat hafalan ujian di atas kertas.
 
 Nik
