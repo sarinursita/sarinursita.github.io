@@ -35,7 +35,7 @@ Di titik itu, gue sadar betul betapa rapuhnya batas antara analisis objektif dan
 
 ## Tiga Elemen Inti yang Dipaksa Berdiri dengan Satu Kaki
 
-Lo pasti ingat bab dasar yang kita baca, Sar, bahwa DSS itu bertumpu pada tritunggal yang tidak bisa dipisahkan: data, model keputusan, dan pengguna (*user*). Tiga elemen ini saling mengunci. Data menyediakan representasi realitas empiris, model menyediakan logika matematis atau relasional untuk memproses skenario, dan pengguna memegang kendali intuisi serta wewenang akhir. 
+Lo pasti ingat bab dasar yang gue pelajari, Sar, bahwa DSS itu bertumpu pada tritunggal yang tidak bisa dipisahkan: data, model keputusan, dan pengguna (*user*). Tiga elemen ini saling mengunci. Data menyediakan representasi realitas empiris, model menyediakan logika matematis atau relasional untuk memproses skenario, dan pengguna memegang kendali intuisi serta wewenang akhir. 
 
 Kalau meminjam taksonomi Daniel Power, apa yang mau dibangun Vina ini masuk ke kategori *model-driven DSS*. Sistem ini bukan sekadar gudang penarik angka historis seperti *data-driven DSS*, melainkan mengandalkan manipulasi parameter finansial dan simulasi skenario buat melihat dampak kebijakan harga sewa terhadap pendapatan jangka panjang. Kekuatan utama *model-driven DSS* ada pada analisis sensitivitas: apa yang terjadi pada tingkat hunian kalau harga kita naikkan satu persen? Bagaimana kalau inflasi melonjak dua persen?
 
@@ -67,7 +67,7 @@ Tadi sore waktu Dylan menelepon sebentar dari asramanya di Magelang cuma buat me
 
 ---
 
-## Bahan Pikir Akhir Pekan
+## Menurut lo gmn? 🤔
 
 Nah, Sar, mumpung otak lo lagi tajam-tajamnya sehabis menyisir materi kuliah sistem informasi, coba bedah kekacauan di kantor gue ini pakai kacamata analitis lo:
 
