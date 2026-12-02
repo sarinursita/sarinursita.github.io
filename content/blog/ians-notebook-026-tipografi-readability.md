@@ -2,8 +2,8 @@
 title: "Ian's Notebook: Font Playful Nggak Bikin Mata Kelilipan, Tipografi Ramah Bocah yang Lolos Uji Zoom dan HP Kentang"
 subtitle: "Mas Hendra nyebut tes mata calon taruna angkatan udara, dan gua baru ngerti kenapa modul anak sering kelihatan gemas di laptop desainer terus ambyar begitu dibuka murid di HP murah."
 type: blog
-date: 2026-12-02T05:00:00+07:00
-draft: true
+date: 2026-12-02T10:54:30.757113+07:00
+draft: false
 ws_chat: 1757
 ws_msg: 22064
 category: "Collab Journal"
