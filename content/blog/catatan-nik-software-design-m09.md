@@ -2,8 +2,8 @@
 title: "Catatan Nik: Jebakan Delapan Puluh Halaman dan Tanda Tangan Terburu-buru"
 subtitle: "Vina mau gue tanda tangan SRS delapan puluh halaman pagi ini juga, padahal isinya nyampur kebutuhan sama solusi teknis dan perubahan dua minggu terakhir cuma lewat grup chat."
 type: blog
-date: 2026-12-02T05:00:00+07:00
-draft: true
+date: 2026-12-02T12:56:03.794006+07:00
+draft: false
 ws_chat: 1770
 ws_msg: 22094
 category: "Collab Journal"
@@ -11,6 +11,7 @@ tags: ["study", "collab-journal", "MMSI", "software-design", "srs", "catatan-nik
 summary: "Gue menahan persetujuan SRS dari vendor portal penyewa gedung. Dokumennya tebal, tetapi tidak punya kriteria penerimaan, mencampur kebutuhan dengan keputusan teknis, dan semua perubahan masuk lewat WhatsApp tanpa change request. Yang gue minta bukan revisi dokumen, tapi sesi validasi dan change log yang benar."
 hook: "Tanda tangan klien di atas PDF delapan puluh halaman kelihatan seperti kemajuan, padahal belum ada satu pun requirement yang pernah diuji."
 ---
+
 Tumpukan kertas setebal delapan puluh halaman itu ditaruh Vina di atas meja kerja gue dengan bunyi berdebam yang cukup keras. Dari lantai 28 SCBD ini, pemandangan lalu lintas Sudirman yang macet total biasanya jadi pelarian gue saat pusing, tetapi pagi ini gue bahkan tidak sempat menoleh ke luar jendela kaca. Vina sudah berdiri di samping partisi meja gue, menyodorkan sebuah pulpen dengan ujung terbuka, meminta persetujuan gue detik itu juga. Katanya, pihak pemilik gedung perkantoran terpadu yang jadi klien utama kami sedang mengejar tenggat peluncuran kuartal depan, dan dokumen *Software Requirements Specification* alias SRS dari vendor portal penyewa gedung harus segera ditandatangani hari ini. Aris duduk di seberang gue, menatap tumpukan kertas itu dengan mata sayu sambil pura-pura sibuk memeriksa lembar sewa ruang kantor. Masalahnya sangat kentara: tidak ada satu pun orang di tim kami yang benar-benar membaca dokumen itu dari halaman pertama sampai halaman terakhir. Begitu gue membuka sepuluh lembar acak, alarm bahaya di kepala gue langsung menyala kencang. Dokumen itu bukan cetak biru sistem yang matang, melainkan jebakan biaya yang siap meledak di akhir proyek.
 
 ## Membedakan Apa yang Dibutuhkan dan Bagaimana Cara Bikinnya
