@@ -50,6 +50,10 @@ Sari memutuskan publish borongan hari ini (bukan bertahap 23-27 Nov seperti renc
 - Halaman matkul `msi.cerivitas.com/materi/<matkul>/` sekarang menaut "Refleksi Catatan Nik sebelum UTS" ke post evaluasi masing-masing (msi-study commit `06a3472`).
 - Slot Senin–Kamis 23–26 Nov: **nol post baru**. Keempatnya sudah tertutup edisi evaluasi di atas (batch Minggu 22 Nov bagian A = Sen–Sel, bagian B = Rab–Kam). Materi m08 tidak ada karena pekan 8 = UTS (kedua matkul lompat m07 → m09).
 
+**Jurnal Ana: PPOP101 sesi 8 tayang 1 Des (telat sehari, publish 2 Des 13:0x WIB).** msg 22098, 1.464 kata,
+`date` tetap `2026-12-01T08:15+07:00`. Sisa sesi 8 masih di WS: **PLDP101 (3 Des, msg 22100, chat 1773)** dan
+**PCPS101 (5 Des, msg 22102, chat 1774)** — dua-duanya belum tayang, nunggu approve Sari.
+
 **Antrean draft blog: kosong.**
 
 ## Next
@@ -78,6 +82,7 @@ Situs sekarang di **https://sarinursita.my.id** (GitHub Pages, workflow `deploy.
 
 ## Last session
 
+- 2026-12-02 · wiz · Jurnal Ana PPOP101 S8 (msg 22098) tayang, date tetap 1 Des; gate bersih, body == WS byte-exact; sisa PLDP (3 Des) + PCPS (5 Des) nunggu approve
 - 2026-12-02 · wiz · Catatan Nik #042 (IAI m09) + #044 (SD m09) tayang 12:55/12:56 WIB setelah approve Sari; #043 ternyata sudah live 30 Nov (POST-LOG masih draft, sudah dibetulkan); sisa #045 (3 Des) + #046 (4 Des)
 - 2026-11-30 · wiz · batch Ian Ep028-030 draft (caption WCAG, CBT/KKNI L2, silabus 1 halaman + RPS D1), semua nunggu approve
 - 2026-11-29 · wiz · Catatan Nik #043 (SSAD m09) dan #044 (SD m09) draft, materi dari RPS karena modul belum terbit
