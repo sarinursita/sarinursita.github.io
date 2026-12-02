@@ -2,8 +2,8 @@
 title: "Catatan Nik: Bintang Tiga yang Bikin Model AI Pingsan"
 subtitle: "Gue kira bikin mesin pembaca keluhan klien itu soal algoritma, ternyata setengah kerjaannya berantem sama singkatan WhatsApp dan bintang tiga."
 type: blog
-date: 2026-12-01T05:00:00+07:00
-draft: true
+date: 2026-12-02T12:55:27.114911+07:00
+draft: false
 ws_chat: 1759
 ws_msg: 22068
 category: "Collab Journal"
@@ -11,6 +11,7 @@ tags: ["study", "collab-journal", "MMSI", "implementasi-artificial-intelligence"
 summary: "Gue lagi bantu Aris bikin analisis sentimen dari tumpukan ulasan penyewa gedung. Akurasi sembilan puluh persen di laptopnya jebol begitu ketemu ulasan campur bahasa, dan biang keroknya bukan modelnya, tapi teksnya yang belum dibersihkan."
 hook: "Model yang hafal kata ramah bisa kelihatan pintar sampai ada penyewa yang mengeluh panjang sambil tetap ngasih bintang tiga."
 ---
+
 Layar monitor kedua gue sore ini isinya baris ke-1.402 dari sebuah *spreadsheet* usang. Bunyi teksnya bikin gue melotot: *"AC lobi gedung bocor parah sampe karpet bau apek, tp mas agennya ramah bgt jd gpp deh."* Di kolom sebelahnya, ada angka rating: 3.
 
 Aris duduk di seberang meja gue di kantor lantai 28 SCBD, mukanya udah kusut banget kayak kertas tisu kena tumpahan kopi. Di samping laptopnya, ada coretan spidol di papan tulis kecil: *Sentiment Analysis Pipeline for Client Retention*. Ide ini awalnya meletup dari Vina. Minggu lalu, Vina dengan senyum lebarnya yang khas orang *business development* bilang di depan manajemen kalau tim kami lagi menyiapkan *AI-driven sentiment engine* buat membaca ribuan ulasan penyewa gedung komersial kami. Vina butuh satu metrik manis buat bahan jualan ke calon investor: tingkat kepuasan tenant berbasis *machine learning*.
