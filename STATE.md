@@ -19,16 +19,20 @@ approve Sari lewat link WS pagi. Ep025 tayang 30 Nov 09:18 WIB (1.438 kata).
 - Batch berikutnya = Ep031 (SKKNI), Ep032, Ep033; jadwal 14/16/18 Des.
 - Kevin dipakai 3 post hampir berurutan (026, 028, 029) — di 030 dokumennya dipindah ke Ian sendiri.
 
-**Catatan Nik #043 dan #044 sudah draft, menunggu approve (29 Nov 2026).**
+**Catatan Nik m09: #042, #043, #044 sudah tayang; #045 dan #046 masih draft (2 Des 2026).**
 
-| # | Post | Matkul | Tayang | Kata |
+| # | Post | Matkul | Status | Kata |
 |---|---|---|---|---|
-| 043 | `catatan-nik-analisa-dan-desain-smart-system-m09` | SSAD m09 | 30 Nov 2026 | 2.107 |
-| 044 | `catatan-nik-software-design-m09` | Software Design m09 | 2 Des 2026 | 1.499 |
+| 042 | `catatan-nik-implementasi-ai-m09` | IAI m09 | tayang 2 Des 12:55 WIB | 1.430 |
+| 043 | `catatan-nik-analisa-dan-desain-smart-system-m09` | SSAD m09 | tayang 30 Nov 10:21 | 2.095 |
+| 044 | `catatan-nik-software-design-m09` | Software Design m09 | tayang 2 Des 12:56 WIB | 1.507 |
+| 045 | `catatan-nik-smart-information-system-m09` | SIS m09 | draft, jadwal 3 Des | 1.554 |
+| 046 | `catatan-nik-metodologi-penelitian-m09` | Metpen m09 | draft, jadwal 4 Des | 1.605 |
 
-- Materi keduanya disusun dari **RPS**, bukan modul, karena modul/slide m09 belum terbit di LMS.
-- Keduanya `draft: true`; approve lewat cron pagi atau `scripts/daily_blog.py --series catatan-nik --approve`.
-- Seed drama baru: D25 (data klien tiga divisi) untuk #043, D26 (SRS delapan puluh halaman) untuk #044.
+- Nomor urut ikut urutan generate/POST-LOG, bukan tanggal tayang: #043 (SSAD) terbit 30 Nov, #042 (IAI) jadwalnya 1 Des.
+- Materi m09 disusun dari **RPS**, bukan modul, karena modul/slide m09 belum terbit di LMS.
+- Sisa approve: `python3 scripts/daily_blog.py --series catatan-nik --approve <slug>`.
+- Kanon Aris: direkrut ~13 Okt 2026. Di #042 (1 Des) usianya di tim ~7 pekan, jadi frasa "belum genap dua bulan" masih benar — tapi frasa relatif begini cepat basi, ganti dengan penanda tanpa jangka waktu kalau post berikutnya menyebut dia lagi.
 
 **Catatan Nik edisi evaluasi pra-UTS: SUDAH TERBIT SEMUA (5 post, 21 Nov 2026).**
 Sari memutuskan publish borongan hari ini (bukan bertahap 23-27 Nov seperti rencana awal), karena UTS Senin 23 Nov.
@@ -74,6 +78,7 @@ Situs sekarang di **https://sarinursita.my.id** (GitHub Pages, workflow `deploy.
 
 ## Last session
 
+- 2026-12-02 · wiz · Catatan Nik #042 (IAI m09) + #044 (SD m09) tayang 12:55/12:56 WIB setelah approve Sari; #043 ternyata sudah live 30 Nov (POST-LOG masih draft, sudah dibetulkan); sisa #045 (3 Des) + #046 (4 Des)
 - 2026-11-30 · wiz · batch Ian Ep028-030 draft (caption WCAG, CBT/KKNI L2, silabus 1 halaman + RPS D1), semua nunggu approve
 - 2026-11-29 · wiz · Catatan Nik #043 (SSAD m09) dan #044 (SD m09) draft, materi dari RPS karena modul belum terbit
 - 2026-11-22 · wiz · batch Catatan Nik bagian B (Rab–Kam 25–26 Nov): materi m08 tidak ada (pekan UTS), slot tertutup edisi evaluasi #039/#040, nol post baru
