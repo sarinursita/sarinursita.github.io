@@ -2,8 +2,8 @@
 title: "Catatan Nik: Ketika Angka Pesanan Minta Dibungkus Sistem Pendukung Keputusan"
 subtitle: "Gue diminta bikin alat bantu keputusan buat membenarkan satu angka yang Vina sudah sebut ke klien, dan jawabannya bukan yang dia mau dengar."
 type: blog
-date: 2026-12-03T05:00:00+07:00
-draft: true
+date: 2026-12-03T10:23:12.015788+07:00
+draft: false
 ws_chat: 1771
 ws_msg: 22096
 category: "Collab Journal"
@@ -11,6 +11,7 @@ tags: ["study", "collab-journal", "MMSI", "smart-information-system", "decision-
 summary: "Vina sudah menyebut angka kenaikan harga sewa ke klien sebelum tim analisis dimintai hitungan, dan sistem pendukung keputusan yang dia mau cuma buat menstempel angka itu. Gue bongkar empat fase keputusan, tiga elemen intinya, dan kenapa fase penerapan yang paling sering gagal."
 hook: "Alat bantu keputusan yang dipesan setelah keputusannya diambil cuma bisa menghasilkan satu hal: pembenaran."
 ---
+
 Spidol hitam di tangan Vina berdecit keras di atas *whiteboard* ruang rapat lantai 28. "Empat belas koma lima persen," katanya tanpa menoleh. Dia melingkari angka itu dua kali, tebal dan mantap, dengan gaya khas *head of sales* yang baru saja memenangkan obrolan makan siang di Pasific Place. 
 
 Gue dan Aris cuma bisa saling lirik di ujung meja. Masalahnya sepele tapi mematikan: Vina sudah melempar angka kenaikan harga sewa itu ke perwakilan pemilik gedung perkantoran mega-proyek yang kami pegang, persis sebelum tim valuasi sempat membuka satu pun baris data historis. Sore harinya, waktu kami tarik ke meja kerja, Vina menepuk pundak Aris sambil tersenyum santai. "Ris, tolong masukin ke *dashboard* rekomendasi ya. Bikin simulasi yang nunjukin kalau angka 14,5 persen itu kalkulasi paling optimal dari sistem kita. Biar pas Mas Danu dan bosnya minta pertanggungjawaban, kita bisa bilang ini hasil *Decision Support System*."
