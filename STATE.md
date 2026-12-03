@@ -19,14 +19,14 @@ approve Sari lewat link WS pagi. Ep025 tayang 30 Nov 09:18 WIB (1.438 kata).
 - Batch berikutnya = Ep031 (SKKNI), Ep032, Ep033; jadwal 14/16/18 Des.
 - Kevin dipakai 3 post hampir berurutan (026, 028, 029) — di 030 dokumennya dipindah ke Ian sendiri.
 
-**Catatan Nik m09: #042, #043, #044 sudah tayang; #045 dan #046 masih draft (2 Des 2026).**
+**Catatan Nik m09: #042-#045 sudah tayang; #046 masih draft (3 Des 2026).**
 
 | # | Post | Matkul | Status | Kata |
 |---|---|---|---|---|
 | 042 | `catatan-nik-implementasi-ai-m09` | IAI m09 | tayang 2 Des 12:55 WIB | 1.430 |
 | 043 | `catatan-nik-analisa-dan-desain-smart-system-m09` | SSAD m09 | tayang 30 Nov 10:21 | 2.095 |
 | 044 | `catatan-nik-software-design-m09` | Software Design m09 | tayang 2 Des 12:56 WIB | 1.507 |
-| 045 | `catatan-nik-smart-information-system-m09` | SIS m09 | draft, jadwal 3 Des | 1.554 |
+| 045 | `catatan-nik-smart-information-system-m09` | SIS m09 | tayang 3 Des 10:23 WIB | 1.552 |
 | 046 | `catatan-nik-metodologi-penelitian-m09` | Metpen m09 | draft, jadwal 4 Des | 1.605 |
 
 - Nomor urut ikut urutan generate/POST-LOG, bukan tanggal tayang: #043 (SSAD) terbit 30 Nov, #042 (IAI) jadwalnya 1 Des.
@@ -82,6 +82,7 @@ Situs sekarang di **https://sarinursita.my.id** (GitHub Pages, workflow `deploy.
 
 ## Last session
 
+- 2026-12-03 · wiz · Catatan Nik #045 (SIS m09) tayang 3 Des 10:23 WIB setelah approve Sari tanpa edit; gate 0 temuan, drift file==WS msg 22096 ratio 1.0, live 200; sisa #046 Metpen (4 Des)
 - 2026-12-02 · wiz · Jurnal Ana PPOP101 S8 (msg 22098) tayang, date tetap 1 Des; gate bersih, body == WS byte-exact; sisa PLDP (3 Des) + PCPS (5 Des) nunggu approve
 - 2026-12-02 · wiz · Catatan Nik #042 (IAI m09) + #044 (SD m09) tayang 12:55/12:56 WIB setelah approve Sari; #043 ternyata sudah live 30 Nov (POST-LOG masih draft, sudah dibetulkan); sisa #045 (3 Des) + #046 (4 Des)
 - 2026-11-30 · wiz · batch Ian Ep028-030 draft (caption WCAG, CBT/KKNI L2, silabus 1 halaman + RPS D1), semua nunggu approve
