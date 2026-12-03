@@ -2,8 +2,8 @@
 title: "Ian's Notebook: Jangan Buka Kelas Kayak Dosen Pengantar Falsafah, Kenapa 30 Detik Pertama Lu Harus Jadi Umpan Pancing"
 subtitle: "Mas Hendra nyebut instruktur yang buka kelas pakai definisi kaku bakal jadi bahan gosip di pantry, dan gua langsung inget betapa sering gua sendiri mulai dari kalimat 'hari ini kita akan mempelajari'."
 type: blog
-date: 2026-12-04T05:00:00+07:00
-draft: true
+date: 2026-12-04T06:16:39.932925+07:00
+draft: false
 ws_chat: 1758
 ws_msg: 22066
 category: "Collab Journal"
@@ -14,13 +14,13 @@ hook: "Tiga puluh detik pertama kelas lu lebih menentukan daripada tiga puluh sl
 
 Sar, lu pernah nggak ngerasa pengen ngilang ditelan bumi pas lagi ngajar?
 
-Senin kemarin di kantor edtech gua, ada kejadian yang bikin gua elus dada bolak-balik. Divisi *corporate training* ngundang instruktur eksternal buat ngisi sesi *onboarding* puluhan analis junior baru. Mas Hendra, lead designer gua yang sinisnya udah level dewa itu, nyeret kursi rodanya ke sebelah kubikel gua sambil bawa kopi tubruk. *"Ian, deloken ta,"* bisik dia pelan. 
+Senin kemarin di kantor edtech gua, ada kejadian yang bikin gua elus dada bolak-balik. Divisi *corporate training* ngundang instruktur eksternal buat ngisi sesi *onboarding* puluhan analis junior baru. Mas Hendra, lead designer gua yang sinisnya udah level dewa itu, nyeret kursi rodanya ke sebelah kubikel gua sambil bawa kopi tubruk. *"Yan, coba lihat tuh,"* bisik dia pelan. 
 
 Gua noleh ke layar monitor utama yang nampilin proyektor ruang rapat. Lu tebak apa yang dilakuin si pemateri di menit pertama? 
 
 Dia nampilin slide warna putih polos dengan logo perusahaan super gede, terus ngomong dengan intonasi datar kayak Siri kehabisan baterai: *"Selamat pagi rekan-rekan sekalian. Hari ini agenda kita adalah mempelajari Modul 4.1: Taksonomi dan Klasifikasi Skema Basis Data Relasional Berdasarkan Protokol Integritas Data."*
 
-Gua langsung ngelirik layar Zoom peserta. Sar, itu beneran kayak kuburan massal virtual. Dalam hitungan lima belas detik, delapan belas dari dua puluh peserta serempak matiin kamera. Sisanya yang masih nyala natap layar dengan mata kosong, tatapan khas karyawan yang jiwanya udah minggat ke Shopee 12.12 atau lagi mikirin cicilan motor. Mas Hendra nyengir kecut di sebelah gua, *"Wes ambyar, Yan. Iki dudu kelas, iki upacara bendera hari Senin."*
+Gua langsung ngelirik layar Zoom peserta. Sar, itu beneran kayak kuburan massal virtual. Dalam hitungan lima belas detik, delapan belas dari dua puluh peserta serempak matiin kamera. Sisanya yang masih nyala natap layar dengan mata kosong, tatapan khas karyawan yang jiwanya udah minggat ke Shopee 12.12 atau lagi mikirin cicilan motor. Mas Hendra nyengir kecut di sebelah gua, *"Wes ambyar, Yan. Iki bukan kelas, iki upacara bendera hari Senin."*
 
 Gua nggak bisa nyalahin pesertanya. Otak manusia itu pelit energi. Kalo lu nodong mereka di detik pertama pake definisi kamus yang kering kerontang, alarm pertahanan biologis mereka bakal langsung teriak: *Bahaya, kebosanan tingkat tinggi terdeteksi, aktifkan mode hemat daya!*
 
