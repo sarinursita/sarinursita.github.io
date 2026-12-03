@@ -2,8 +2,8 @@
 title: "Catatan Nik: Dokumen Lima Puluh Delapan Persen dan Nama Klien yang Ketinggalan"
 subtitle: "Gue yang harus menjelaskan ke klien baru kenapa dokumen studi kelayakan kami masih menyebut nama klien lain di halaman empat belas, dan gue sendiri baru sadar paragrafnya memang hasil comot dari laporan lama."
 type: blog
-date: 2026-12-04T05:00:00+07:00
-draft: true
+date: 2026-12-04T06:05:59.343137+07:00
+draft: false
 ws_chat: 1775
 ws_msg: 22104
 category: "Collab Journal"
@@ -11,6 +11,7 @@ tags: ["study", "collab-journal", "MMSI", "metodologi-penelitian", "plagiarisme"
 summary: "Gue menerima balik dokumen studi kelayakan kami dengan skor kemiripan 58 persen dan nama klien lama yang masih nempel di halaman empat belas. Aris menyusunnya dalam semalam dengan menyalin paragraf dari tiga laporan terdahulu, menukar beberapa kata dengan sinonim, dan menyalin daftar pustaka tanpa pernah membuka sumber aslinya. Yang gue pelajari: mozaik dan sitasi hantu itu pelanggaran, dua gaya sitasi dalam satu kantor bikin kacau, dan angka kemiripan cuma alat bantu, bukan vonis."
 hook: "Klien mengembalikan proposal kami tanpa membacanya sampai selesai, dengan satu baris catatan: pastikan dokumen ini bukan hasil daur ulang dari kompetitor."
 ---
+
 Layar laptop gue pagi ini menyala dengan warna merah stabilo yang bikin sakit mata. Bukan dari revisi anggaran, tapi dari tangkapan layar laporan *iThenticate* yang dikirim balik oleh tim pengadaan klien baru kami di kawasan Sudirman. Di halaman empat belas dokumen studi kelayakan yang kami kirim dua hari lalu, ada satu kalimat yang disorot tebal: *"...berdasarkan proyeksi arus kas PT Mahakarya Graha untuk kuartal empat."*
 
 Masalahnya, nama klien yang sedang kami dekati ini adalah PT Mega Prospek Mandiri. Mahakarya Graha itu klien lama kantor kami dari era sebelum perombakan tim valuasi, saat Bram masih memimpin divisi komersial.
