@@ -86,7 +86,7 @@ Melihat tumpukan draf yang berserakan di layar kerja gue menjelang batas pengiri
 2. Dalam praktikum penyusunan tinjauan pustaka tesis lo nanti, seandainya lo menemukan artikel ilmiah yang idenya sangat brilian tapi gaya sitasinya kacau dan mencantumkan sumber sekunder yang rantai rujukannya sudah terputus, langkah metodologis apa yang bakal lo ambil sebelum memutuskan memakai atau membuang klaim dari artikel tersebut?
 3. Mengapa angka indeks kemiripan yang sangat rendah, misalnya hanya 3% pada naskah setebal lima puluh halaman, justru sering kali memicu kecurigaan akademik yang sama besarnya dengan angka kemiripan yang terlalu tinggi?
 
-Gue mau menutup laptop kantor sebentar, menyeduh teh kamomil hangat untuk meredakan tegang di leher, lalu beralih membuka *library* Zotero buat merapikan draf tugas kita.
+Gue mau menutup laptop kantor sebentar, menyeduh teh kamomil hangat untuk meredakan tegang di leher, lalu beralih membuka *library* Zotero buat merapikan draf tugas gue.
 
 Salam hangat dari meja kerja yang baru selesai dibersihkan,
 
