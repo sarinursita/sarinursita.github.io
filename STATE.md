@@ -19,7 +19,7 @@ approve Sari lewat link WS pagi. Ep025 tayang 30 Nov 09:18 WIB (1.438 kata).
 - Batch berikutnya = Ep031 (SKKNI), Ep032, Ep033; jadwal 14/16/18 Des.
 - Kevin dipakai 3 post hampir berurutan (026, 028, 029) — di 030 dokumennya dipindah ke Ian sendiri.
 
-**Catatan Nik m09: #042-#045 sudah tayang; #046 masih draft (3 Des 2026).**
+**Catatan Nik m09: #042-#046 sudah tayang semua (4 Des 2026).**
 
 | # | Post | Matkul | Status | Kata |
 |---|---|---|---|---|
@@ -27,11 +27,11 @@ approve Sari lewat link WS pagi. Ep025 tayang 30 Nov 09:18 WIB (1.438 kata).
 | 043 | `catatan-nik-analisa-dan-desain-smart-system-m09` | SSAD m09 | tayang 30 Nov 10:21 | 2.095 |
 | 044 | `catatan-nik-software-design-m09` | Software Design m09 | tayang 2 Des 12:56 WIB | 1.507 |
 | 045 | `catatan-nik-smart-information-system-m09` | SIS m09 | tayang 3 Des 10:23 WIB | 1.552 |
-| 046 | `catatan-nik-metodologi-penelitian-m09` | Metpen m09 | draft, jadwal 4 Des | 1.605 |
+| 046 | `catatan-nik-metodologi-penelitian-m09` | Metpen m09 | tayang 4 Des 06:05 WIB | 1.605 |
 
 - Nomor urut ikut urutan generate/POST-LOG, bukan tanggal tayang: #043 (SSAD) terbit 30 Nov, #042 (IAI) jadwalnya 1 Des.
 - Materi m09 disusun dari **RPS**, bukan modul, karena modul/slide m09 belum terbit di LMS.
-- Sisa approve: `python3 scripts/daily_blog.py --series catatan-nik --approve <slug>`.
+- #046 tayang lewat `daily_blog.py --approve`; file repo == WS msg 22104 (1.605 kata, byte-exact), fix guardrail "draf tugas gue" sudah ada di dua sisi sebelum tayang. Live 200.
 - Kanon Aris: direkrut ~13 Okt 2026. Di #042 (1 Des) usianya di tim ~7 pekan, jadi frasa "belum genap dua bulan" masih benar — tapi frasa relatif begini cepat basi, ganti dengan penanda tanpa jangka waktu kalau post berikutnya menyebut dia lagi.
 
 **Catatan Nik edisi evaluasi pra-UTS: SUDAH TERBIT SEMUA (5 post, 21 Nov 2026).**
@@ -82,6 +82,7 @@ Situs sekarang di **https://sarinursita.my.id** (GitHub Pages, workflow `deploy.
 
 ## Last session
 
+- 2026-12-04 · wiz · Catatan Nik #046 (Metpen m09) tayang 06:05 WIB setelah approve Sari; file==WS msg 22104 (1.605 kata), live 200; seri m09 selesai 5/5
 - 2026-12-03 · wiz · Catatan Nik #045 (SIS m09) tayang 3 Des 10:23 WIB setelah approve Sari tanpa edit; gate 0 temuan, drift file==WS msg 22096 ratio 1.0, live 200; sisa #046 Metpen (4 Des)
 - 2026-12-02 · wiz · Jurnal Ana PPOP101 S8 (msg 22098) tayang, date tetap 1 Des; gate bersih, body == WS byte-exact; sisa PLDP (3 Des) + PCPS (5 Des) nunggu approve
 - 2026-12-02 · wiz · Catatan Nik #042 (IAI m09) + #044 (SD m09) tayang 12:55/12:56 WIB setelah approve Sari; #043 ternyata sudah live 30 Nov (POST-LOG masih draft, sudah dibetulkan); sisa #045 (3 Des) + #046 (4 Des)
