@@ -11,7 +11,6 @@ tags: ["study", "collab-journal", "MMSI", "implementasi-artificial-intelligence"
 summary: "Gue baru aja nonton demo vendor yang bilang modelnya paham makna kata, terus ngekasih skor positif ke keluhan parkiran basement yang banjir dua hari. Yang salah bukan cuma modelnya, tapi cara gue dan Aris ngukur hasilnya."
 hook: "Model yang bisa nebak dua kalimat mirip artinya belum tentu bisa bedain pujian dari keluhan."
 ---
-
 Layar proyektor di ruang rapat lantai 28 masih menyala terang waktu konsultan vendor kecerdasan buatan itu tersenyum lebar. Di slide presentasinya, terpampang grafik tiga dimensi penuh titik-titik warna-warni yang saling mengelompok rapi. Mas Dion, representatif vendor yang dari tadi gemar menyelipkan istilah teknis tingkat tinggi, memamerkan dua kalimat ulasan penyewa gedung: *"Pendingin ruangan di lobi sangat sejuk"* dan *"AC resepsionis dingin banget"*. Di layar, kedua kalimat itu otomatis terpetakan saling menempel dengan skor kesamaan sembilan puluh delapan persen.
 
 Vina langsung menoleh ke arah perwakilan klien korporat kami sambil menyilangkan kaki, memasang senyum *business development* andalannya. Vina berbisik cukup keras supaya seisi meja dengar, bilang kalau sistem berbasis *deep learning* yang mereka tawarkan ini jauh melompati model *machine learning* jadul yang minggu lalu dirakit tim internal. Katanya, kecerdasan buatan yang sekarang disewa perusahaannya bakal benar-benar paham keluhan penyewa gedung secara mendalam, bukan cuma menghafal kata kunci seperti anak SD belajar mengeja.
@@ -32,7 +31,7 @@ Ruang rapat mendadak hening. Vina terdiam, menatap layar dengan mata membelalak 
 
 Waktu sesi rapat diskors untuk rehat makan siang, Aris langsung menarik kursi kerjanya mendekat ke meja gue di sudut lantai 28. Jari-jarinya gemetar waktu membuka terminal Python di laptopnya. Aris panik bukan main karena Vina sempat membisikinya di lorong pantry: kalau vendor ini gagal membuktikan kemampuannya hari ini, tanggung jawab pembenahan model sentimen gedung kembali jatuh ke pundak Aris sebelum akhir pekan.
 
-Kelemahan eksperimen TF-IDF Aris di catatan belajar kita sebelumnya memang nyata. Representasi matriks frekuensi kata klasik memperlakukan setiap kata sebagai entitas yang berdiri sendiri di ruang hampa. Di mata TF-IDF, kata "dingin" dan kata "sejuk" itu orthogonal, alias sama sekali tidak punya hubungan keluarga. Kalau penyewa menulis komplain pakai kata "gerah", lalu data latih Aris cuma punya kata "panas", model klasik Aris bakal buta total karena jarak kedua kata itu dianggap tak terhingga. 
+Kelemahan eksperimen TF-IDF Aris di catatan belajar gue sebelumnya memang nyata. Representasi matriks frekuensi kata klasik memperlakukan setiap kata sebagai entitas yang berdiri sendiri di ruang hampa. Di mata TF-IDF, kata "dingin" dan kata "sejuk" itu orthogonal, alias sama sekali tidak punya hubungan keluarga. Kalau penyewa menulis komplain pakai kata "gerah", lalu data latih Aris cuma punya kata "panas", model klasik Aris bakal buta total karena jarak kedua kata itu dianggap tak terhingga. 
 
 Vendor tadi mencoba menyelesaikan masalah ini dengan *word embedding*. Alih-alih merepresentasikan kata sebagai angka frekuensi yang jarang dan terisolasi, teknik penanaman kata ini memetakan setiap kata menjadi vektor padat berdimensi rendah, biasanya antara seratus sampai tiga ratus dimensi. 
 
