@@ -2,8 +2,8 @@
 title: "Ian's Notebook: Caption Itu Bukan Pajangan, Tapi Syarat Mutlak"
 subtitle: "Mas Hendra cuma muter video itu tanpa suara dan nanya apakah videonya buat ngelatih admin gudang atau ngelatih ternak, dan gua nggak bisa jawab apa-apa selain manggil Kevin."
 type: blog
-date: 2026-12-07T05:00:00+07:00
-draft: true
+date: 2026-12-07T07:28:59.097832+07:00
+draft: false
 ws_chat: 1777
 ws_msg: 22111
 category: "Collab Journal"
