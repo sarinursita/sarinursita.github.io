@@ -28,7 +28,7 @@ Gua langsung panggil Kevin detik itu juga. Pas ditegur, si Kevin malah bilang, "
 
 Nih ya Sar, ini kesalahan fatal yang sering banget dilakukan sama *content creator*, *learning designer* karbitan, bahkan pengajar online. Mereka mikir *caption* atau teks terjemahan itu cuma bonus visual tambahan. Pajangan. Fitur opsional yang dipasang kalau lagi sempet, atau diserahin bulat-bulat ke algoritma mesin yang ngaco. 
 
-Padahal dalam dunia *Instructional Design* dan prinsip aksesibilitas WCAG (*Web Content Accessibility Guidelines*), **caption itu syarat mutlak, dudu hiasan.**
+Padahal dalam dunia *Instructional Design* dan prinsip aksesibilitas WCAG (*Web Content Accessibility Guidelines*), **caption itu syarat mutlak, bukan hiasan.**
 
 ---
 
