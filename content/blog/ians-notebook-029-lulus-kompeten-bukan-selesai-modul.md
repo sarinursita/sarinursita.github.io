@@ -12,7 +12,7 @@ summary: "Dashboard Kevin nunjukin 98 persen operator gudang lulus modul keselam
 hook: "Sertifikat digital terbit buat 45 operator gudang dalam tiga hari, dan kuis penentunya cuma nanya apa yang harus dilakuin kalau melihat tumpahan oli di lantai."
 ---
 
-Gua hampir aja nyembur kopi pas ndelok *dashboard* analitik yang dipamerin Kevin tadi pagi di kantor.
+Gua hampir aja nyembur kopi pas lihat *dashboard* analitik yang dipamerin Kevin tadi pagi di kantor.
 
 Anak itu dateng ke meja gua sambil senyum lebar, bangga pol. Dia baru aja ngerilis modul *e-learning* keselamatan kerja buat tim gudangnya Pak Wijaya. Di layarnya, ada grafik bar warna hijau menjulang tinggi. Sertifikat digital udah terbit buat 45 operator gudang. 
 
