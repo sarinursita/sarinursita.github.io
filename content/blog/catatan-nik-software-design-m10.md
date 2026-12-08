@@ -24,7 +24,7 @@ Pertemuan hari itu berakhir bukan dengan tepuk tangan, melainkan dengan ketegang
 
 ## Model itu Ilusi Kesepakatan, Bukan Cetak Biru Absolut
 
-Di materi *Software Design* minggu ini, ada satu kalimat yang kedengarannya abstrak: model bukan sistemnya, model adalah cara kita menyepakati apa yang sedang kita bicarakan. Waktu mendengar itu di ruang kuliah, gue cuma manggut-manggut sambil mencatat. Tapi melihat Vina dan Bu Retno saling tatap di ruang rapat lantai 28, gue baru sadar betapa mahalnya harga sebuah kesalahpahaman visual.
+Di materi kuliah minggu ini, ada satu kalimat yang kedengarannya abstrak: model bukan sistemnya, model adalah cara kita menyepakati apa yang sedang kita bicarakan. Waktu mendengar itu di ruang kuliah, gue cuma manggut-manggut sambil mencatat. Tapi melihat Vina dan Bu Retno saling tatap di ruang rapat lantai 28, gue baru sadar betapa mahalnya harga sebuah kesalahpahaman visual.
 
 Vina menyodorkan diagram konteks tingkat tinggi itu ke klien dengan niat meredakan kekhawatiran mereka. Bagi Vina, model itu adalah alat pemasaran, cara cepat untuk bilang, "Tenang, sistem kami canggih dan bisa nyambung ke mana-mana." Namun, bagi Bu Retno, diagram yang sama adalah kontrak fungsional. Materinya memperingatkan hal ini secara gamblang: model selalu abstraksi. 
 
@@ -38,11 +38,11 @@ Satu model yang dipakai untuk audiens berbeda tanpa penjelasan batasan asumsi ha
 
 ## Kotak di Papan Tulis dan Pertarungan Menentukan Batas
 
-Kekacauan presentasi tadi berakar dari cara Aris memahami apa yang kita pelajari sebagai *context model*. Secara konseptual, *context model* dipakai buat menetapkan *system boundary* alias batas sistem, yakni garis imajiner yang memisahkan apa yang masuk ke dalam tanggung jawab pembangunan kita dan apa yang tinggal di luar sebagai entitas eksternal. 
+Kekacauan presentasi tadi berakar dari cara Aris memahami apa yang gue pelajari sebagai *context model*. Secara konseptual, *context model* dipakai buat menetapkan *system boundary* alias batas sistem, yakni garis imajiner yang memisahkan apa yang masuk ke dalam tanggung jawab pembangunan kita dan apa yang tinggal di luar sebagai entitas eksternal. 
 
 Setelah Bu Retno melempar pertanyaan maut itu, Aris mencoba membela diri dengan suara pelan. "Maksud dari panah itu, Bu Retno, sistem kami cuma mengekspor berkas CSV berisi ringkasan nilai valuasi. Nanti staf Bu Retno yang mengunggah berkas itu secara manual ke modul keuangan."
 
-Wajah Bu Retno langsung berubah dingin. "Aris, kalau tim kami masih harus *download* dan *upload* berkas secara manual, itu namanya bukan sistem terintegrasi. Di proposal awal, Vina bilangnya *seamless end-to-end valuation pipeline*. Kalau cuma lempar-lemparan berkas CSV, itu sama saja dengan alur kerja kami sepuluh tahun lalu, cuma formatnya ganti dari kertas ke fail digital."
+Wajah Bu Retno langsung berubah dingin. "Aris, kalau tim kami masih harus *download* dan *upload* berkas secara manual, itu namanya bukan sistem terintegrasi. Di proposal awal, Vina bilangnya *seamless end-to-end valuation pipeline*. Kalau cuma lempar-lemparan berkas CSV, itu sama saja dengan alur kerja kami sepuluh tahun lalu, cuma formatnya ganti dari kertas ke file digital."
 
 Di titik itu, gue melihat langsung bagaimana *context model* bekerja sekaligus gagal. *Context diagram* Aris memang berhasil memetakan siapa saja tetangga di sekitar sistem kami. Di papan tulis terlihat jelas entitas eksternal: [Tim Penilai Internal], [Basis Data Properti], [Layanan Peta Digital], dan [Sistem Keuangan Klien]. Tapi diagram itu tidak punya daya untuk menjelaskan *kedalaman* batas tersebut. 
 
@@ -74,7 +74,11 @@ Garis batas sistem ditarik bukan di mana algoritma berhenti bekerja secara optim
 
 ---
 
-Selesai rapat yang melelahkan itu, gue sempat duduk berdua sama Aris di pantry, menemaninya minum kopi saset sambil meninjau ulang catatan materi yang sama. Ada beberapa hal yang terus mengganjal di kepala gue dan rasanya seru banget buat kita bedah bareng:
+Selesai rapat yang melelahkan itu, gue sempat duduk berdua sama Aris di pantry, menemaninya minum kopi saset sambil meninjau ulang catatan materi yang sama.
+
+## Menurut lo gmn? 🤔
+
+Ada beberapa hal yang terus mengganjal di kepala gue dan rasanya seru banget buat kita bedah bareng:
 
 * Kalau batas sistem (*system boundary*) pada kenyataannya selalu ditentukan oleh kompromi anggaran dan dinamika politik kekuasaan antar divisi seperti kasus Bu Retno tadi, sejauh mana sebuah *context diagram* murni teknis bisa dianggap valid dalam fase awal rekayasa perangkat lunak? 
 * Materinya menekankan bahwa *context model* sengaja menyembunyikan detail seperti aliran data dan urutan interaksi demi kesederhanaan visual. Dalam konteks negosiasi ruang lingkup dengan klien non-teknis, apakah kesederhanaan visual ini justru menjadi jebakan berbahaya (*anti-pattern*) yang memicu ekspektasi palsu? Bagaimana cara seorang analis sistem menggambar batas yang cukup sederhana untuk dipahami manajemen, tapi cukup tegas agar tidak dieksploitasi seperti yang dilakukan Vina dan Bu Retno?
