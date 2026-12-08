@@ -2,8 +2,8 @@
 title: "Ian's Notebook: 'Lulus' Itu Kompeten, Bukan Cuma Selesai Nonton Video 100 Persen"
 subtitle: "Kevin dateng ke meja gua sambil nunjukin completion rate 98 persen buat modul keselamatan kerja gudang, dan Mas Hendra cuma lewat sekali sebelum gua sadar kuisnya nanya apa yang harus dilakuin kalau ada tumpahan oli."
 type: blog
-date: 2026-12-09T05:00:00+07:00
-draft: true
+date: 2026-12-09T06:49:59.136049+07:00
+draft: false
 ws_chat: 1778
 ws_msg: 22113
 category: "Collab Journal"
@@ -20,9 +20,9 @@ Anak itu dateng ke meja gua sambil senyum lebar, bangga pol. Dia baru aja ngeril
 
 Gua belum sempet jawab, Mas Hendra lewat di belakang kita sambil nuntun cangkir tehnya. Dia berhenti sebentar, nengok ke layar Kevin, terus nyeletuk datar banget. 
 
-"Yan, anak-anak gudangnya Pak Wijaya itu lek ditanya prosedur penataan palet barang berbahaya pas *forklift* jalan, kira-kira beneran iso opo mung pinter nge-click *next* sambil ditinggal buka Shopee?"
+"Yan, anak-anak gudangnya Pak Wijaya itu kalau ditanya prosedur penataan palet barang berbahaya pas *forklift* jalan, kira-kira beneran bisa atau cuma pinter nge-click *next* sambil ditinggal buka Shopee?"
 
-Kevin langsung kicep. Gua cuma bs menahan tawa. 
+Kevin langsung kicep. Gua cuma bisa menahan tawa. 
 
 Pas gua cek isi kuisnya Kevin, pantesan aja 98 persen lulus. Pertanyaannya model begini: *"Apa yang harus dilakukan jika melihat tumpahan oli di lantai gudang? A. Dibersihkan, B. Dibiarkan, C. Dipakai seluncuran."* 
 
