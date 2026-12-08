@@ -1,7 +1,7 @@
 ---
 title: "Jurnal Ana: Kenapa Anak Kecil Nggak Butuh Kamus tapi Tiba-tiba Bisa Ngomong?"
 date: 2026-12-08T08:15:00+07:00
-draft: true
+draft: false
 author: "Ana"
 category: Collab Journal
 tags:
