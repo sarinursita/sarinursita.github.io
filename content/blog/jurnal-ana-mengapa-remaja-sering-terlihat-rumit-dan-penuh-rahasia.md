@@ -1,7 +1,7 @@
 ---
 title: "Jurnal Ana: Mengapa Remaja Sering Terlihat Rumit dan Penuh Rahasia?"
 date: 2026-12-10T08:15:00+07:00
-draft: true
+draft: false
 author: "Ana"
 category: Collab Journal
 tags:
