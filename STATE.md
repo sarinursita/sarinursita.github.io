@@ -4,6 +4,12 @@
 
 ## Now
 
+**Jurnal Ana PLDP101 S9 tayang 10 Des 20:30 WIB** (telat dari slot 08:15 karena nunggu approve).
+Post *Mengapa Remaja Sering Terlihat Rumit dan Penuh Rahasia?* (ws_msg 22186, 1.596 kata), commit `22c491d`,
+live 200 di `/blog/jurnal-ana-mengapa-remaja-sering-terlihat-rumit-dan-penuh-rahasia/`. Sari menanyakan
+apakah Leo boleh dipakai lagi → dicek: 3 dari 26 post, anak yang sama (4 th, murid TK Ana), jadi dipertahankan.
+**Sisa antrean sesi 9: PCPS101 S9 (Sab 12 Des)** masih `draft: true`, nunggu approve.
+
 **Ian's Notebook: antrean draft terisi sampai 11 Des 2026.** Batch 028-030 di-generate 30 Nov
 (chat 1777/1778/1779, model `gemini/models/gemini-3.6-flash`), semuanya `draft: true` dan menunggu
 approve Sari lewat link WS pagi. Ep025 tayang 30 Nov 09:18 WIB (1.438 kata).
@@ -82,6 +88,7 @@ Situs sekarang di **https://sarinursita.my.id** (GitHub Pages, workflow `deploy.
 
 ## Last session
 
+- 2026-12-10 · wiz · Jurnal Ana PLDP101 S9 (msg 22186, *Mengapa Remaja Sering Terlihat Rumit…*) tayang 20:30 WIB setelah approve Sari; gate bersih, live 200; keputusan Leo = nama berulang boleh karena anaknya sama (3/26 post); sisa PCPS101 S9 (12 Des) nunggu approve
 - 2026-12-04 · wiz · Catatan Nik #046 (Metpen m09) tayang 06:05 WIB setelah approve Sari; file==WS msg 22104 (1.605 kata), live 200; seri m09 selesai 5/5
 - 2026-12-03 · wiz · Catatan Nik #045 (SIS m09) tayang 3 Des 10:23 WIB setelah approve Sari tanpa edit; gate 0 temuan, drift file==WS msg 22096 ratio 1.0, live 200; sisa #046 Metpen (4 Des)
 - 2026-12-02 · wiz · Jurnal Ana PPOP101 S8 (msg 22098) tayang, date tetap 1 Des; gate bersih, body == WS byte-exact; sisa PLDP (3 Des) + PCPS (5 Des) nunggu approve
