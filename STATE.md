@@ -4,11 +4,12 @@
 
 ## Now
 
-**Jurnal Ana PLDP101 S9 tayang 10 Des 20:30 WIB** (telat dari slot 08:15 karena nunggu approve).
-Post *Mengapa Remaja Sering Terlihat Rumit dan Penuh Rahasia?* (ws_msg 22186, 1.596 kata), commit `22c491d`,
-live 200 di `/blog/jurnal-ana-mengapa-remaja-sering-terlihat-rumit-dan-penuh-rahasia/`. Sari menanyakan
-apakah Leo boleh dipakai lagi → dicek: 3 dari 26 post, anak yang sama (4 th, murid TK Ana), jadi dipertahankan.
-**Sisa antrean sesi 9: PCPS101 S9 (Sab 12 Des)** masih `draft: true`, nunggu approve.
+**Jurnal Ana PCPS101 S9 tayang 12 Des 07:47 WIB** (publish pagi sebelum slot 08:15; `date` field tetap
+`2026-12-12T08:15:00+07:00`). Post *Anak yang Nggak Menangis Waktu Ditinggal: Apakah Dia Baik-Baik Saja?*
+(ws_msg 22188, 1.869 kata), commit `a3a324f`, live 200 di
+`/blog/jurnal-ana-anak-yang-nggak-menangis-waktu-ditinggal-apakah-dia-baik-baik-saja/`. Anak kasus baru **Alya**
+(4 th, 1/27 post) — Leo tidak dipakai lagi di post ini. **Sesi 9 tuntas 3/3** (PPOP 8 Des · PLDP 10 Des · PCPS 12 Des).
+Berikutnya: sesi 10 PPOP101 Sel 15 Des, materi College-Drip sesi 10, generate batch Minggu pagi.
 
 **Ian's Notebook: antrean draft terisi sampai 11 Des 2026.** Batch 028-030 di-generate 30 Nov
 (chat 1777/1778/1779, model `gemini/models/gemini-3.6-flash`), semuanya `draft: true` dan menunggu
@@ -88,6 +89,7 @@ Situs sekarang di **https://sarinursita.my.id** (GitHub Pages, workflow `deploy.
 
 ## Last session
 
+- 2026-12-12 · wiz · Jurnal Ana PCPS101 S9 (msg 22188, *Anak yang Nggak Menangis Waktu Ditinggal…*) tayang 07:47 WIB setelah approve Sari; body == WS byte-exact (1.869 kata), gate LOLOS, live 200; sesi 9 tuntas 3/3
 - 2026-12-10 · wiz · Jurnal Ana PLDP101 S9 (msg 22186, *Mengapa Remaja Sering Terlihat Rumit…*) tayang 20:30 WIB setelah approve Sari; gate bersih, live 200; keputusan Leo = nama berulang boleh karena anaknya sama (3/26 post); sisa PCPS101 S9 (12 Des) nunggu approve
 - 2026-12-04 · wiz · Catatan Nik #046 (Metpen m09) tayang 06:05 WIB setelah approve Sari; file==WS msg 22104 (1.605 kata), live 200; seri m09 selesai 5/5
 - 2026-12-03 · wiz · Catatan Nik #045 (SIS m09) tayang 3 Des 10:23 WIB setelah approve Sari tanpa edit; gate 0 temuan, drift file==WS msg 22096 ratio 1.0, live 200; sisa #046 Metpen (4 Des)
