@@ -1,7 +1,7 @@
 ---
 title: "Jurnal Ana: Anak yang Nggak Menangis Waktu Ditinggal: Apakah Dia Baik-Baik Saja?"
 date: 2026-12-12T08:15:00+07:00
-draft: true
+draft: false
 author: "Ana"
 category: Collab Journal
 tags:
