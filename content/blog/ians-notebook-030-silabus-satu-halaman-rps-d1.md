@@ -2,8 +2,8 @@
 title: "Ian's Notebook: Brosur Kelas Kegedean Dokumennya, Bikin Silabus 1 Halaman Sebelum Kecebur RPS D1"
 subtitle: "Gua susun silabus empat belas halaman semalaman biar keliatan serius, dan Mas Hendra cuma butuh satu kalimat buat bikin gua sadar dokumen itu nggak bakal dibaca siapa-siapa."
 type: blog
-date: 2026-12-11T05:00:00+07:00
-draft: true
+date: 2026-12-11T08:08:11.484989+07:00
+draft: false
 ws_chat: 1779
 ws_msg: 22115
 category: "Collab Journal"
