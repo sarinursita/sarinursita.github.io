@@ -14,7 +14,7 @@ hook: "Empat belas halaman, penuh hiasan vector Canva, dan satu kalimat Mas Hend
 
 Sar, lu pernah gak nemu dokumen yang bikin lu cape duluan padahal baru baca halaman pertama? 
 
-Kemarin gua masuk ruang rapat sambil bawa tumpukan kertas tebel kayak skripsi. Silabus baru buat program *up-skilling* internal edtech tempat gua kerja, gua susun sendiri semalaman karena gua pikir makin tebel makin keliatan serius. Tebalnya 14 halaman, Sar. Warnanya penuh hiasan *vector* Canva yang dia ambil dari *template* gratisan, isinya paragraf panjang bertele-tele soal "filosofi pembelajaran kontemporer". 
+Kemarin gua masuk ruang rapat sambil bawa tumpukan kertas tebel kayak skripsi. Silabus baru buat program *up-skilling* internal edtech tempat gua kerja, gua susun sendiri semalaman karena gua pikir makin tebel makin keliatan serius. Tebalnya 14 halaman, Sar. Warnanya penuh hiasan *vector* Canva yang gua ambil dari *template* gratisan, isinya paragraf panjang bertele-tele soal "filosofi pembelajaran kontemporer". 
 
 Gua cuma bisa nahan napas pas Mas Hendra lewat, ngambil itu dokumen, mbalik ke halaman tiga, lalu nanya datar banget. 
 
@@ -39,7 +39,7 @@ Gua cerita dikit ya. Ci Mel kemaren sempet ngomel ke gua gara-gara pegawai toko 
 
 Kalau lu kasih mereka dokumen berlembar-lembar pake bahasa akademis yang mbulet, mereka bakal *mental block*. Makanya, buat kelas *short course*, *bootcamp*, atau proyek liburan, **Silabus 1-Halaman** itu harga mati.
 
-Silabus 1-halaman itu dudu sekadar merangkum teks dadi cilik-cilik terus dipaksain masuk satu lembar kertas A4. Dudu gitu, Sar. Ini soal *information architecture*. Lu memangkas semua *fluff* (omong kosong akademis) dan cuma nyisain komponen inti yang operasional. 
+Silabus 1-halaman itu bukan sekadar merangkum teks jadi cilik-cilik terus dipaksain masuk satu lembar kertas A4. Bukan gitu, Sar. Ini soal *information architecture*. Lu memangkas semua *fluff* (omong kosong akademis) dan cuma nyisain komponen inti yang operasional. 
 
 ---
 
@@ -76,7 +76,7 @@ Gua tau lu paling seneng kalau gua kasih resep praktis yang bisa langsung lu eks
 3. **Tool Stack & Prerequisite (Kanan atas):** 
    Daftar aplikasi gratisan yang kudu di-install sebelum hari-H. Bebas ribet.
 4. **Weekly Project Milestone (Tengah ke Bawah):** 
-   Bagi dadi 4 kolom atau 4 baris simpel:
+   Bagi jadi 4 kolom atau 4 baris simpel:
    *   *Sesi 1:* Desain Karakter & Logic Pergerakan Dasar.
    *   *Sesi 2:* Bikin Obstacle & System Scoring.
    *   *Sesi 3:* Sound Effect & Level Design.
@@ -92,12 +92,12 @@ Dokumen model gini tuh bikin orang tua murid langsung nyeletuk, *"Wah, jelas ban
 
 Tapi ntar dulu, Sar. Lu kan juga punya mimpi biar kelas-kelas lu ini gak cuma mandek jadi kelas liburan anak-anak, tapi punya nilai tawar tinggi. Gimana kalau suatu saat ada lembaga vokasi atau kampus yang mau kerja sama sama lu buat buka program D1 Game Development atau Digital Content Creation?
 
-Pas momen itu tiba, lu gak bisa cuma nyodorin Silabus 1-Halaman itu. Lu kudu ngeremik isi silabus ringkas tadi dadi dokumen RPS.
+Pas momen itu tiba, lu gak bisa cuma nyodorin Silabus 1-Halaman itu. Lu kudu ngeremik isi silabus ringkas tadi jadi dokumen RPS.
 
 Cara nransformasikannya simpel kok, gak usah bikin kepala meledak:
 
-*   **Milestone Sesi** di Silabus 1-Halaman lu break down dadi **Sub-CPMK** di RPS. (Misal: dari *"Bikin Karakter Moving"* dadi *"Mahasiswa mampu mengimplementasikan variabel logika pergerakan objek 2D menggunakan rumus aljabar dasar"*).
-*   **Demo Day** di Silabus 1-Halaman lu ubah dadi **Evaluasi Portofolio Akhir** dengan bobot 40% dari total nilai SKS.
+*   **Milestone Sesi** di Silabus 1-Halaman lu break down jadi **Sub-CPMK** di RPS. (Misal: dari *"Bikin Karakter Moving"* jadi *"Mahasiswa mampu mengimplementasikan variabel logika pergerakan objek 2D menggunakan rumus aljabar dasar"*).
+*   **Demo Day** di Silabus 1-Halaman lu ubah jadi **Evaluasi Portofolio Akhir** dengan bobot 40% dari total nilai SKS.
 *   **Tool Stack** di silabus lu lengkapi pake **Daftar Pustaka / Referensi Modul** resmi.
 
 Pola pikirnya: Silabus 1-halaman itu *interface* depan buat pengguna (*user-facing*), sedangkan RPS itu *source code* backend-nya buat sistem formal (*system-facing*). Lu sebagai *programmer* pasti paham banget analogi ini kan?
@@ -110,7 +110,7 @@ Gua gak mau lu cuma manggut-manggut pas moco tulisan gua ini terus balik ngoding
 
 Sekarang giliran lu, Sar. 
 
-Gua tantang lu buat milih *satu* kelas proyek kreatif anak paling favorit yang biasa lu pegang di Bintaro, terus rombak silabus lama lu yang berantakan itu dadi format **Silabus 1-Halaman** yang super bersih dan *engaging*.
+Gua tantang lu buat milih *satu* kelas proyek kreatif anak paling favorit yang biasa lu pegang di Bintaro, terus rombak silabus lama lu yang berantakan itu jadi format **Silabus 1-Halaman** yang super bersih dan *engaging*.
 
 Coba lu bayangin format visualnya, pangkas semua kalimat yang gak penting, terus fokus ke hasil akhir proyek yang bisa dibikin sama anak-anak itu.
 
