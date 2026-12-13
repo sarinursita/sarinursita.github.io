@@ -11,9 +11,10 @@
 (4 th, 1/27 post) — Leo tidak dipakai lagi di post ini. **Sesi 9 tuntas 3/3** (PPOP 8 Des · PLDP 10 Des · PCPS 12 Des).
 Berikutnya: sesi 10 PPOP101 Sel 15 Des, materi College-Drip sesi 10, generate batch Minggu pagi.
 
-**Ian's Notebook: antrean draft terisi sampai 11 Des 2026.** Batch 028-030 di-generate 30 Nov
-(chat 1777/1778/1779, model `gemini/models/gemini-3.6-flash`), semuanya `draft: true` dan menunggu
-approve Sari lewat link WS pagi. Ep025 tayang 30 Nov 09:18 WIB (1.438 kata).
+**Ian's Notebook: antrean draft terisi sampai 18 Des 2026.** Batch 031-033 di-generate 13 Des pagi
+(chat 1800/1801/1802, model `gemini/models/gemini-3.6-flash` tingkat 1, fallback tidak kepakai),
+semuanya `draft: true` dan menunggu approve Sari lewat link WS pagi. Commit blog `1eae6a7` masih
+**lokal** — `git push` diblokir kebijakan approval cron; job approve pagi yang akan mendorongnya.
 
 | Ep | Post | Tayang | Kata |
 |---|---|---|---|
@@ -22,9 +23,14 @@ approve Sari lewat link WS pagi. Ep025 tayang 30 Nov 09:18 WIB (1.438 kata).
 | 028 | `ians-notebook-028-caption-wajib-aksesibilitas` | 7 Des | 1.327 |
 | 029 | `ians-notebook-029-lulus-kompeten-bukan-selesai-modul` | 9 Des | 1.365 |
 | 030 | `ians-notebook-030-silabus-satu-halaman-rps-d1` | 11 Des | 1.229 |
+| 031 | `ians-notebook-031-skkni-standar-industri-bootcamp` | 14 Des | 1.138 |
+| 032 | `ians-notebook-032-difusi-inovasi-rogers` | 16 Des | 1.178 |
+| 033 | `ians-notebook-033-rolling-fitur-wa-satu-per-minggu` | 18 Des | 1.266 |
 
-- Batch berikutnya = Ep031 (SKKNI), Ep032, Ep033; jadwal 14/16/18 Des.
-- Kevin dipakai 3 post hampir berurutan (026, 028, 029) — di 030 dokumennya dipindah ke Ian sendiri.
+- Batch berikutnya = Ep034 (testimoni alumni), Ep035, Ep036; jadwal 21/23/25 Des 2026.
+- Kevin istirahat di batch 031-033 (dia dipakai di 026, 028, 029); Mas Hendra muncul di ketiganya.
+
+Last session: 2026-12-13 · wiz · Ian's Notebook batch 031-033 masuk queue draft
 
 **Catatan Nik m09: #042-#046 sudah tayang semua (4 Des 2026).**
 
