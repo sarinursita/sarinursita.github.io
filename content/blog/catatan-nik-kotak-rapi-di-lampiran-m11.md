@@ -5,7 +5,7 @@ type: "blog"
 date: "2026-12-16T05:00:00+07:00"
 draft: true
 ws_chat: 1812
-ws_msg: 22250
+ws_msg: 22255
 category: "Collab Journal"
 tags: ["study", "collab-journal", "MMSI", "software-design", "pemodelan-sistem", "catatan-nik"]
 summary: "Unit 14B ditawarkan ke dua klien sekaligus karena aplikasi pencatatan unit cuma punya satu kolom keterangan bebas, bukan status yang punya aturan pindah. Gue lalu bedah tiga model yang seharusnya ada di dokumen itu: model interaksi yang memperlihatkan titik gagal antarkomponen, model struktur yang menjelaskan apa saja isi sistem beserta multiplisitasnya, dan model perilaku yang mengunci perpindahan dari dipesan ke terbayar. Permintaan Vina menambal masalahnya dengan pop-up notifikasi, padahal yang bolong definisi status dan aturan transisinya. Ujungnya MDE: model jadi artefak utama, bukan lampiran laporan yang dibuang ke lemari arsip."

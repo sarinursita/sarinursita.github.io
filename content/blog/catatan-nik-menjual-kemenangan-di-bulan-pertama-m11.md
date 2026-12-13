@@ -5,7 +5,7 @@ type: "blog"
 date: "2026-12-17T05:00:00+07:00"
 draft: true
 ws_chat: 1813
-ws_msg: 22252
+ws_msg: 22254
 category: "Collab Journal"
 tags: ["study", "collab-journal", "MMSI", "smart-information-system", "studi-kasus-dss", "catatan-nik"]
 summary: "Vina mau mengirim studi kasus DSS penentuan harga sewa ke ajang penghargaan regional, lengkap dengan grafik efisiensi tiga puluh lima persen. Pas gue buka log server, pemakaiannya nyaris nol: agen sudah balik ke Excel. Gue bedah empat fase Simon yang dipotong di gerbang implementation, model regresi rumit yang dipilih karena paling canggih padahal keputusannya cukup aturan ambang, dan pelajaran pilot yang tidak pernah dihitung sebagai utang pemeliharaan. Mas Danu jadi saksi paling jujur: dia cuma butuh tahu dalam sepuluh detik apakah penawaran penyewa masih di atas batas toleransi."
