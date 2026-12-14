@@ -2,8 +2,8 @@
 title: "Ian's Notebook: Ngapain Pusing Bikin Silabus dari Nol kalau Negara Udah Menyiapkan Kunci Jawabannya?"
 subtitle: "Gua susun daftar kompetensi lulusan program jalur cepat dari perut sendiri, dan Mas Hendra cuma butuh satu pertanyaan buat bikin gua sadar dokumen yang gua cari sudah ada versi resminya, gratis, dan disusun asosiasi industri."
 type: blog
-date: 2026-12-14T05:00:00+07:00
-draft: true
+date: 2026-12-14T17:29:58.677677+07:00
+draft: false
 ws_chat: 1800
 ws_msg: 22226
 category: "Collab Journal"
