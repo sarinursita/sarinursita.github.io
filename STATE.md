@@ -4,12 +4,12 @@
 
 ## Now
 
-**Jurnal Ana PCPS101 S9 tayang 12 Des 07:47 WIB** (publish pagi sebelum slot 08:15; `date` field tetap
-`2026-12-12T08:15:00+07:00`). Post *Anak yang Nggak Menangis Waktu Ditinggal: Apakah Dia Baik-Baik Saja?*
-(ws_msg 22188, 1.869 kata), commit `a3a324f`, live 200 di
-`/blog/jurnal-ana-anak-yang-nggak-menangis-waktu-ditinggal-apakah-dia-baik-baik-saja/`. Anak kasus baru **Alya**
-(4 th, 1/27 post) — Leo tidak dipakai lagi di post ini. **Sesi 9 tuntas 3/3** (PPOP 8 Des · PLDP 10 Des · PCPS 12 Des).
-Berikutnya: sesi 10 PPOP101 Sel 15 Des, materi College-Drip sesi 10, generate batch Minggu pagi.
+**Jurnal Ana PPOP101 S10 tayang 15 Des 16:05 WIB** (publish setelah Sari approve, `date` field tetap slot
+`2026-12-15T08:15:00+07:00`). Post *Kenapa Kita Sering Hidup Seperti Robot Tanpa Jiwa?* (ws_msg 22257, 1.450 kata
+API, body == WS byte-exact), commit `f27a074`, live 200 di
+`/blog/jurnal-ana-kenapa-kita-sering-hidup-seperti-robot-tanpa-jiwa/`, kartu muncul di `/blog/`. Gate LOLOS,
+pembuka/pamungkas BERSIH. Murid: **Toby** (4 th, TK) — anak kanon yang sama dengan post 10 Nov (2/30 post),
+dipertahankan. **Sesi 10 sisa 2 draft `draft: true`**: PLDP101 (17 Des, msg 22259) dan PCPS101 (19 Des, msg 22261).
 
 **Ian's Notebook Ep031 tayang 14 Des 17:29 WIB** — *Ngapain Pusing Bikin Silabus dari Nol kalau Negara
 Udah Menyiapkan Kunci Jawabannya?* (SKKNI, ws chat 1800 / ws_msg 22226, 1.138 kata, versi WS = versi file,
@@ -97,6 +97,8 @@ Situs sekarang di **https://sarinursita.my.id** (GitHub Pages, workflow `deploy.
 
 ## Last session
 
+- 2026-12-15 · wiz · Jurnal Ana PPOP101 S10 (msg 22257, *Kenapa Kita Sering Hidup Seperti Robot Tanpa Jiwa?*) tayang 16:05 WIB setelah approve Sari; gate LOLOS, body == WS byte-exact (1.450 kata), live 200; Toby = anak kanon yang sama dengan 10 Nov (2/30 post); sisa PLDP 17 Des + PCPS 19 Des `draft: true`
+- 2026-12-14 · wiz · Ian's Notebook Ep031 (SKKNI) tayang 17:29 WIB, Ep032/033 masih draft
 - 2026-12-13 · wiz · Catatan Nik batch bagian B (Rab–Kam 16–17 Des) draft: #054 SD m11 *Kotak-Kotak Rapi di Lampiran…* (1.569 kata, seed D36, ws 1812/22250) dan #055 SIS m11 *Menjual Kemenangan di Bulan Pertama…* (1.726 kata, seed D37, ws 1813/22252); gate check-frontmatter 0 temuan, dua-duanya `draft: true` nunggu approve
 - 2026-12-12 · wiz · Jurnal Ana PCPS101 S9 (msg 22188, *Anak yang Nggak Menangis Waktu Ditinggal…*) tayang 07:47 WIB setelah approve Sari; body == WS byte-exact (1.869 kata), gate LOLOS, live 200; sesi 9 tuntas 3/3
 - 2026-12-10 · wiz · Jurnal Ana PLDP101 S9 (msg 22186, *Mengapa Remaja Sering Terlihat Rumit…*) tayang 20:30 WIB setelah approve Sari; gate bersih, live 200; keputusan Leo = nama berulang boleh karena anaknya sama (3/26 post); sisa PCPS101 S9 (12 Des) nunggu approve
