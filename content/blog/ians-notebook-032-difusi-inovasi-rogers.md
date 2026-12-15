@@ -22,7 +22,7 @@ Mas Hendra mendadak berdiri di samping meja gua sambil bawa cangkir kopi hitamny
 
 "Yan, ini fitur baru atau pajangan museum?" tanyanya datar banget, tanpa ekspresi.
 
-Gua cuma bisa hela napas. *Lek* kita selalu nyalahin user yang dianggap "gaptek" atau "males belajar hal baru", kita gak bakal pernah maju. Masalahnya bukan di usernya, tapi di cara inovasi itu didistribusikan. Gua jadi teringat salah satu jurnal klasik yang baru aja gua bedah buat tugas kuliah S2 gua di Surabaya minggu ini. 
+Gua cuma bisa hela napas. Kalau kita selalu nyalahin user yang dianggap "gaptek" atau "males belajar hal baru", kita gak bakal pernah maju. Masalahnya bukan di usernya, tapi di cara inovasi itu didistribusikan. Gua jadi teringat salah satu jurnal klasik yang baru aja gua bedah buat tugas kuliah S2 gua di Surabaya minggu ini. 
 
 Teori tua tahun 1962 buatan Everett Rogers: *Diffusion of Innovations* (DOI). Teori ini menjelaskan kenapa ada fitur atau teknologi keren yang diadopsi kilat, dan kenapa ada yang matinya merana kayak fitur *voice note* di kantor gua.
 
