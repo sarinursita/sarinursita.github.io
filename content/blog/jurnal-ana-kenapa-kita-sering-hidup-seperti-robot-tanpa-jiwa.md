@@ -1,7 +1,7 @@
 ---
 title: "Jurnal Ana: Kenapa Kita Sering Hidup Seperti Robot Tanpa Jiwa?"
 date: 2026-12-15T08:15:00+07:00
-draft: true
+draft: false
 author: "Ana"
 category: Collab Journal
 tags:
