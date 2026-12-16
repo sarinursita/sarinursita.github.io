@@ -2,8 +2,8 @@
 title: "Ian's Notebook: Fitur Baru Udah Canggih Tapi Gak Ada yang Pakai? Jangan Menyalahkan User Dulu"
 subtitle: "Tim product designer rilis fitur voice note feedback dan cuma dipakai 3,8 persen pengajar; Mas Hendra nyebut fitur itu pajangan museum, dan gua sadar masalahnya bukan user gaptek tapi cara inovasi itu disebar."
 type: blog
-date: 2026-12-16T05:00:00+07:00
-draft: true
+date: 2026-12-16T07:13:40.546011+07:00
+draft: false
 ws_chat: 1801
 ws_msg: 22228
 category: "Collab Journal"
