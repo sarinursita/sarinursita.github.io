@@ -38,7 +38,7 @@ Nah, pada anak remaja, lantai bawahnya sudah selesai dibangun dan mesinnya beker
 
 Jadi kalau anak remaja emosinya labil, sebentar tertawa lepas lalu semenit kemudian menangis di kamar, itu bukan karena mereka drama. Mesin emosi mereka memang sedang gas pol, tapi rem logikanya belum terpasang sempurna. 
 
-Di materi kita dijelaskan ada lima ciri khas emosi mereka:
+Di materi kuliahku dijelaskan ada lima ciri khas emosi mereka:
 * Emosi yang berubah sangat cepat (pagi bersemangat, sore merasa dunia mau kiamat)
 * Sedang sibuk mencari siapa sebenarnya diri mereka yang unik
 * Teman sebaya mendadak terasa jauh lebih penting daripada keluarga sendiri
@@ -61,7 +61,7 @@ Hubungan orang tua dan remaja ini persis seperti memegang tali layang-layang. Ka
 
 Kuncinya adalah mengulur tali itu secara bertahap. Melepas kontrol pelan-pelan, bukan dengan kekerasan atau rasa curiga, tapi sambil tetap memegang gulungan talinya dengan hangat. 
 
-Riset di modul kita bilang, kalau kualitas kelekatan antara anak dan orang tua itu tinggi, orang tua sebenarnya tidak perlu repot-repot memberi terlalu banyak aturan ketat. Kenapa? Karena anak yang merasa aman dan didengar di rumah secara otomatis akan menjaga dirinya sendiri saat berada di luar. Rumah jadi tempat bersandar, bukan penjara yang ingin dia tinggalkan secepat mungkin.
+Riset di modul kuliahku bilang, kalau kualitas kelekatan antara anak dan orang tua itu tinggi, orang tua sebenarnya tidak perlu repot-repot memberi terlalu banyak aturan ketat. Kenapa? Karena anak yang merasa aman dan didengar di rumah secara otomatis akan menjaga dirinya sendiri saat berada di luar. Rumah jadi tempat bersandar, bukan penjara yang ingin dia tinggalkan secepat mungkin.
 
 Dulu, waktu aku harus ikut merawat adik tiriku yang masih kecil setelah kepergian almarhumah Ibu, aku pernah melakukan kesalahan besar ini. Karena cemas dan takut dia kenapa-kenapa, aku jadi terlalu mengatur segalanya. Aku cerewet menanyakan hal-hal kecil sampai adikku malah menarik diri dan menutup pintu kamarnya rapat-rapat. Butuh waktu lama buat aku menyadari bahwa rasa cemas yang berlebihan dari orang tua sering kali terasa seperti racun bagi anak yang sedang bertumbuh.
 
@@ -79,7 +79,7 @@ Rasulullah sendiri selalu memercayai anak-anak muda dengan tanggung jawab besar.
 
 Ketika anak remaja merasa dihargai eksistensinya, hormon stres mereka turun. Mereka tidak perlu memberontak secara ekstrem hanya untuk membuktikan kalau suara mereka ada. Sebaliknya, anak-anak yang terlalu dikekang secara otoriter, atau malah yang terlalu dimanjakan dengan materi tanpa kehadiran emosional orang tua, punya risiko lebih besar untuk terjerumus ke kenakalan, obat-obatan terlarang, bahkan depresi berat dan keputusasaan.
 
-Data di modul kita cukup bikin sesak napas. Depresi pada remaja, terutama anak perempuan, semakin meningkat. Dan bunuh diri menjadi penyebab kematian nomor tiga pada remaja. Ini alarm keras buat kita semua. Anak-anak kita sedang hidup di dunia yang sangat bising dan menuntut banyak hal. Kalau di rumah mereka tidak menemukan rasa aman dan penerimaan tanpa syarat, ke mana lagi mereka harus pulang?
+Data di modul yang aku pelajari cukup bikin sesak napas. Depresi pada remaja, terutama anak perempuan, semakin meningkat. Dan bunuh diri menjadi penyebab kematian nomor tiga pada remaja. Ini alarm keras buat kita semua. Anak-anak kita sedang hidup di dunia yang sangat bising dan menuntut banyak hal. Kalau di rumah mereka tidak menemukan rasa aman dan penerimaan tanpa syarat, ke mana lagi mereka harus pulang?
 
 ---
 
@@ -93,7 +93,7 @@ Aku kepikiran satu hal praktis yang mungkin bisa kamu coba terapkan untuk mengem
 
 Bagaimana kalau dalam satu sesi proyek, kamu memberikan kebebasan penuh berbasis otonomi terarah (*student-led project*)? 
 
-Misalnya, daripada kamu menentukan proyek koding atau dunia Minecraft apa yang harus mereka bangun langkah demi langkah, kamu cukup memberikan tema besar atau sebuah masalah sosial sederhana. Lalu, biarkan mereka sendiri yang memilih mau membuat apa, membentuk kelompok kecil sendiri beranggotakan lima orang (seperti konsep *clique* pertemanan sebaya yang ada di materi kita), dan membagi peran di antara mereka. Peranmu di sana bukan lagi sebagai instruktur yang serba tahu, tapi murni sebagai fasilitator yang mengawasi dengan hangat dan memvalidasi ide-ide mereka yang liar.
+Misalnya, daripada kamu menentukan proyek koding atau dunia Minecraft apa yang harus mereka bangun langkah demi langkah, kamu cukup memberikan tema besar atau sebuah masalah sosial sederhana. Lalu, biarkan mereka sendiri yang memilih mau membuat apa, membentuk kelompok kecil sendiri beranggotakan lima orang (seperti konsep *clique* pertemanan sebaya yang ada di materi kuliahku), dan membagi peran di antara mereka. Peranmu di sana bukan lagi sebagai instruktur yang serba tahu, tapi murni sebagai fasilitator yang mengawasi dengan hangat dan memvalidasi ide-ide mereka yang liar.
 
 Pertanyaan kecil dariku untuk bahan renunganmu: di kelas-kelas kreatifmu selama ini, seberapa banyak ruang keputusan yang benar-benar kamu serahkan ke tangan anak-anak itu, dan bagian mana yang kira-kira masih bisa kamu longgarkan talinya supaya mereka merasakan sensasi bertanggung jawab atas karya mereka sendiri?
 
