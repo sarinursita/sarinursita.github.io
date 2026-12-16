@@ -11,12 +11,12 @@ API, body == WS byte-exact), commit `f27a074`, live 200 di
 pembuka/pamungkas BERSIH. Murid: **Toby** (4 th, TK) — anak kanon yang sama dengan post 10 Nov (2/30 post),
 dipertahankan. **Sesi 10 sisa 2 draft `draft: true`**: PLDP101 (17 Des, msg 22259) dan PCPS101 (19 Des, msg 22261).
 
-**Ian's Notebook Ep031 tayang 14 Des 17:29 WIB** — *Ngapain Pusing Bikin Silabus dari Nol kalau Negara
-Udah Menyiapkan Kunci Jawabannya?* (SKKNI, ws chat 1800 / ws_msg 22226, 1.138 kata, versi WS = versi file,
-ratio 1.0000). Sari approve dari chat ("ok bisa publish"); commit publish `0c2935c` sudah di `origin/main`,
-live 200 di `/blog/ians-notebook-031-skkni-standar-industri-bootcamp/`. Gate pra-approve bersih: `normalize_body(ws)`
-= body file, `check-frontmatter` nol temuan (satu-satunya em dash = tanda tangan `— Ian`), tokoh cuma Mas Hendra
-(kanon "Yan" tetap). **Ep032 (16 Des) & Ep033 (18 Des) masih `draft: true`**, ws 1801/1802, ws_msg 22228/22230.
+**Ian's Notebook Ep032 tayang 16 Des 07:13 WIB** — *Fitur Baru Udah Canggih Tapi Gak Ada yang Pakai?
+Jangan Menyalahkan User Dulu* (Diffusion of Innovations Rogers, ws chat 1801 / ws_msg 22228, 1.178 kata,
+versi WS = versi file, ratio 1.0000). Koreksi Sari sebelum tayang: `*Lek*` → `Kalau` (file + WS satu PUT,
+commit `50f23d6`), publish commit `99af19f`, live 200 di `/blog/ians-notebook-032-difusi-inovasi-rogers/`,
+frasa "Kalau kita selalu nyalahin user" terverifikasi ada di halaman live. **Ep033 (18 Des) masih
+`draft: true`** (ws 1802, ws_msg 22230, 1.266 kata) — masih ada `lek` di baris 51 belum dikoreksi.
 
 | Ep | Post | Tayang | Kata |
 |---|---|---|---|
@@ -26,13 +26,13 @@ live 200 di `/blog/ians-notebook-031-skkni-standar-industri-bootcamp/`. Gate pra
 | 029 | `ians-notebook-029-lulus-kompeten-bukan-selesai-modul` | 9 Des | 1.365 |
 | 030 | `ians-notebook-030-silabus-satu-halaman-rps-d1` | 11 Des | 1.229 |
 | 031 | `ians-notebook-031-skkni-standar-industri-bootcamp` | 14 Des 17:29 | 1.138 |
-| 032 | `ians-notebook-032-difusi-inovasi-rogers` | 16 Des (draft) | 1.178 |
+| 032 | `ians-notebook-032-difusi-inovasi-rogers` | 16 Des 07:13 | 1.178 |
 | 033 | `ians-notebook-033-rolling-fitur-wa-satu-per-minggu` | 18 Des (draft) | 1.266 |
 
 - Batch berikutnya = Ep034 (testimoni alumni), Ep035, Ep036; jadwal 21/23/25 Des 2026.
 - Kevin istirahat di batch 031-033 (dia dipakai di 026, 028, 029); Mas Hendra muncul di ketiganya.
 
-Last session: 2026-12-14 · wiz · Ian's Notebook Ep031 (SKKNI) tayang 17:29 WIB, Ep032/033 masih draft
+Last session: 2026-12-16 · wiz · Ian Ep032 (Difusi Rogers) tayang 07:13 WIB setelah koreksi Lek→Kalau; Ep033 masih draft (18 Des)
 
 **Catatan Nik m09: #042-#046 sudah tayang semua (4 Des 2026).**
 
