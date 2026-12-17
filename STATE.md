@@ -4,12 +4,19 @@
 
 ## Now
 
+**Jurnal Ana PLDP101 S10 tayang 17 Des 18:40 WIB** (publish setelah Sari approve, `date` field tetap slot
+`2026-12-17T08:15:00+07:00`). Post *Pintu Kamar yang Tertutup Rapat dan Rahasia Menghadapinya* (ws_msg 22259,
+1.426 kata API, body == WS byte-exact), commit `5f0cd30`, live 200 di
+`/blog/jurnal-ana-pintu-kamar-yang-tertutup-rapat-dan-rahasia-menghadapinya/`, kartu muncul di `/blog/`. Gate
+LOLOS, pembuka/pamungkas BERSIH. Revisi Sari pagi 17 Des (`modul/materi kita` → milik Ana, 4×) sudah masuk WS +
+arsip + HTML live. **Sesi 10 sisa 1 draft `draft: true`**: PCPS101 (19 Des, msg 22261).
+
 **Jurnal Ana PPOP101 S10 tayang 15 Des 16:05 WIB** (publish setelah Sari approve, `date` field tetap slot
 `2026-12-15T08:15:00+07:00`). Post *Kenapa Kita Sering Hidup Seperti Robot Tanpa Jiwa?* (ws_msg 22257, 1.450 kata
 API, body == WS byte-exact), commit `f27a074`, live 200 di
 `/blog/jurnal-ana-kenapa-kita-sering-hidup-seperti-robot-tanpa-jiwa/`, kartu muncul di `/blog/`. Gate LOLOS,
 pembuka/pamungkas BERSIH. Murid: **Toby** (4 th, TK) — anak kanon yang sama dengan post 10 Nov (2/30 post),
-dipertahankan. **Sesi 10 sisa 2 draft `draft: true`**: PLDP101 (17 Des, msg 22259) dan PCPS101 (19 Des, msg 22261).
+dipertahankan.
 
 **Ian's Notebook Ep032 tayang 16 Des 07:13 WIB** — *Fitur Baru Udah Canggih Tapi Gak Ada yang Pakai?
 Jangan Menyalahkan User Dulu* (Diffusion of Innovations Rogers, ws chat 1801 / ws_msg 22228, 1.178 kata,
@@ -32,7 +39,7 @@ frasa "Kalau kita selalu nyalahin user" terverifikasi ada di halaman live. **Ep0
 - Batch berikutnya = Ep034 (testimoni alumni), Ep035, Ep036; jadwal 21/23/25 Des 2026.
 - Kevin istirahat di batch 031-033 (dia dipakai di 026, 028, 029); Mas Hendra muncul di ketiganya.
 
-Last session: 2026-12-16 · wiz · Ian Ep032 (Difusi Rogers) tayang 07:13 WIB setelah koreksi Lek→Kalau; Ep033 masih draft (18 Des)
+Last session: 2026-12-17 · wiz · Jurnal Ana PLDP101 S10 (Pintu Kamar) tayang 18:40 WIB setelah revisi modul kuliahku; sisa PCPS101 19 Des draft
 
 **Catatan Nik m09: #042-#046 sudah tayang semua (4 Des 2026).**
 
