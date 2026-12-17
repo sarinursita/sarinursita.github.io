@@ -1,7 +1,7 @@
 ---
 title: "Jurnal Ana: Pintu Kamar yang Tertutup Rapat dan Rahasia Menghadapinya"
 date: 2026-12-17T08:15:00+07:00
-draft: true
+draft: false
 author: "Ana"
 category: Collab Journal
 tags:
