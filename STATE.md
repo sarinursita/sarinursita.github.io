@@ -18,12 +18,13 @@ API, body == WS byte-exact), commit `f27a074`, live 200 di
 pembuka/pamungkas BERSIH. Murid: **Toby** (4 th, TK) — anak kanon yang sama dengan post 10 Nov (2/30 post),
 dipertahankan.
 
-**Ian's Notebook Ep032 tayang 16 Des 07:13 WIB** — *Fitur Baru Udah Canggih Tapi Gak Ada yang Pakai?
-Jangan Menyalahkan User Dulu* (Diffusion of Innovations Rogers, ws chat 1801 / ws_msg 22228, 1.178 kata,
-versi WS = versi file, ratio 1.0000). Koreksi Sari sebelum tayang: `*Lek*` → `Kalau` (file + WS satu PUT,
-commit `50f23d6`), publish commit `99af19f`, live 200 di `/blog/ians-notebook-032-difusi-inovasi-rogers/`,
-frasa "Kalau kita selalu nyalahin user" terverifikasi ada di halaman live. **Ep033 (18 Des) masih
-`draft: true`** (ws 1802, ws_msg 22230, 1.266 kata) — masih ada `lek` di baris 51 belum dikoreksi.
+**Ian's Notebook Ep033 tayang 18 Des 07:01 WIB** — *Mau Pamer Fitur Baru di Grup WA? Lempar Satu per Minggu
+Biar Murid Lu Nggak Pingsan* (adopsi bertahap / change management, ws chat 1802 / ws_msg 22230, 1.266 kata,
+versi WS = versi file, ratio 1.0000). Koreksi Sari sebelum tayang: `Budak Minecraft` → `Anak Kelas Minecraft`
+(kata Melayu yang di Indonesia berarti budak) + `lek` → `kalau` (file + WS satu PUT, commit `507a3da`), publish
+commit `7e90f39`, live 200 di `/blog/ians-notebook-033-rolling-fitur-wa-satu-per-minggu/`, subjudul baru
+terverifikasi ada di halaman live. `Wes, itu aja dulu` sengaja dibiarkan. **Queue kosong** — batch berikutnya
+Ep034 (testimoni alumni), Ep035, Ep036; jadwal 21/23/25 Des 2026, belum digenerate.
 
 | Ep | Post | Tayang | Kata |
 |---|---|---|---|
@@ -34,12 +35,12 @@ frasa "Kalau kita selalu nyalahin user" terverifikasi ada di halaman live. **Ep0
 | 030 | `ians-notebook-030-silabus-satu-halaman-rps-d1` | 11 Des | 1.229 |
 | 031 | `ians-notebook-031-skkni-standar-industri-bootcamp` | 14 Des 17:29 | 1.138 |
 | 032 | `ians-notebook-032-difusi-inovasi-rogers` | 16 Des 07:13 | 1.178 |
-| 033 | `ians-notebook-033-rolling-fitur-wa-satu-per-minggu` | 18 Des (draft) | 1.266 |
+| 033 | `ians-notebook-033-rolling-fitur-wa-satu-per-minggu` | 18 Des 07:01 | 1.266 |
 
 - Batch berikutnya = Ep034 (testimoni alumni), Ep035, Ep036; jadwal 21/23/25 Des 2026.
 - Kevin istirahat di batch 031-033 (dia dipakai di 026, 028, 029); Mas Hendra muncul di ketiganya.
 
-Last session: 2026-12-17 · wiz · Jurnal Ana PLDP101 S10 (Pintu Kamar) tayang 18:40 WIB setelah revisi modul kuliahku; sisa PCPS101 19 Des draft
+Last session: 2026-12-18 · wiz · Ian's Notebook Ep033 (rolling fitur WA) tayang 07:01 WIB setelah koreksi `Budak Minecraft`→`Anak Kelas Minecraft` + `lek`→`kalau` (file + WS satu PUT); queue kosong, Ep034-036 (21/23/25 Des) belum digenerate
 
 **Catatan Nik m09: #042-#046 sudah tayang semua (4 Des 2026).**
 
