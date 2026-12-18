@@ -9,7 +9,7 @@ tags:
   - jurnal-ana
   - psikologi
   - collab-journal
-summary: "Leo bilang rumahnya berisik justru waktu sepi, dan kalimat itu membuatku nggak bisa berhenti mikir seharian. Malam itu aku belajar dari Aisha Hamden kenapa pernikahan orang tua adalah atap tak kasat mata buat anak-anaknya."
+summary: "Bima bilang rumahnya berisik justru waktu sepi, dan kalimat itu membuatku nggak bisa berhenti mikir seharian. Malam itu aku belajar dari Aisha Hamden kenapa pernikahan orang tua adalah atap tak kasat mata buat anak-anaknya."
 subtitle: "Aku merenungkan poros roda pernikahan, peran ayah yang bukan sekadar mesin pencari nafkah, dan kenapa rumah yang tidak dihiasi dzikir disebut seperti kuburan."
 hook: "Seorang anak empat tahun bilang rumahnya berisik, padahal tidak ada satu pun suara di sana."
 ws_project: 157
