@@ -2,8 +2,8 @@
 title: "Ian's Notebook: Mau Pamer Fitur Baru di Grup WA? Lempar Satu per Minggu Biar Murid Lu Nggak Pingsan"
 subtitle: "Gua hampir kirim satu pengumuman grup WhatsApp berisi lima aturan dan empat fitur baru sekaligus, dan Mas Hendra cuma nanya gua mau ngajar pelatihan atau bikin peserta mute grup selamanya."
 type: blog
-date: 2026-12-18T05:00:00+07:00
-draft: true
+date: 2026-12-18T07:01:30.981855+07:00
+draft: false
 ws_chat: 1802
 ws_msg: 22230
 category: "Collab Journal"
