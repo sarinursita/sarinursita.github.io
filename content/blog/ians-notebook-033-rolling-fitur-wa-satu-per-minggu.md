@@ -40,7 +40,7 @@ Kalau lu lempar lima fitur sekaligus dalam satu minggu, energi mental mereka hab
 
 ---
 
-## Bayangin Budak Minecraft Lu Disuruh Pake 10 Mod Sekaligus
+## Bayangin Anak Kelas Minecraft Lu Disuruh Pake 10 Mod Sekaligus
 
 Coba lu bayangin anak-anak di kelas *Minecraft creative coding* lu di Cerivitas. 
 
@@ -48,7 +48,7 @@ Kalau di hari pertama lu langsung buka server yang udah dipasangin *mod* Redston
 
 Anak-anak itu bakal kebingungan di *spawn point*. Mereka bukannya asyik bikin bangunan, tapi malah terus-terusan nanya di grup: *"Kak Sari, tombol ini buat apa?"*, *"Kak, aku kok gak bisa jalan?"*, *"Kak, kok layarku eror?"*. Akhirnya sesi jam pertama habis cuma buat *troubleshooting* hal-hal sepele.
 
-Tapi coba lek lu balik skenarionya. 
+Tapi coba kalau lu balik skenarionya. 
 
 Minggu pertama, biarin mereka main di mode dasar dulu. Kenalan sama area mainnya, cara *login*, dan cara obrolan dasar di grup WA. Wes, itu aja dulu. 
 
