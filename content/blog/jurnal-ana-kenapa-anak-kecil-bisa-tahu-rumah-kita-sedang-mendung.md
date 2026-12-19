@@ -1,7 +1,7 @@
 ---
 title: "Jurnal Ana: Kenapa Anak Kecil Bisa Tahu Rumah Kita Sedang 'Mendung'?"
 date: 2026-12-19T08:15:00+07:00
-draft: true
+draft: false
 author: "Ana"
 category: Collab Journal
 tags:
