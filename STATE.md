@@ -4,6 +4,15 @@
 
 ## Now
 
+**Jurnal Ana PCPS101 S10 tayang 20 Des** (publish setelah Sari approve, `date` field tetap slot
+`2026-12-19T08:15:00+07:00`). Post *Kenapa Anak Kecil Bisa Tahu Rumah Kita Sedang 'Mendung'?* (ws_msg 22261,
+1.182 kata API, body == WS byte-exact), live 200 di
+`/blog/jurnal-ana-kenapa-anak-kecil-bisa-tahu-rumah-kita-sedang-mendung/`, kartu muncul di `/blog/`. Gate LOLOS,
+pembuka/pamungkas BERSIH (WARN frasa umum lintas post). Revisi Sari sebelum tayang (3 tahap): ejaan
+**Hamden → Hamdan**, nama penulis diulang 5× → 1× body (+1 summary) dengan sebutan buku *Menumbuhkan Iman pada
+Anak* sekali, dan **framing "catatan kuliah yang kamu kirim" dihapus** (materi = yang Ana pelajari, bukan kiriman
+Sari). **Sesi 10 tuntas 3/3**; tak ada draft `draft: true` tersisa; batch sesi 11 (22/24/26 Des) belum digenerate.
+
 **Jurnal Ana PLDP101 S10 tayang 17 Des 18:40 WIB** (publish setelah Sari approve, `date` field tetap slot
 `2026-12-17T08:15:00+07:00`). Post *Pintu Kamar yang Tertutup Rapat dan Rahasia Menghadapinya* (ws_msg 22259,
 1.426 kata API, body == WS byte-exact), commit `5f0cd30`, live 200 di
@@ -105,6 +114,7 @@ Situs sekarang di **https://sarinursita.my.id** (GitHub Pages, workflow `deploy.
 
 ## Last session
 
+- 2026-12-20 · wiz · Jurnal Ana PCPS101 S10 (msg 22261, *Kenapa Anak Kecil Bisa Tahu Rumah Kita Sedang 'Mendung'?*) tayang setelah approve Sari; gate LOLOS, body == WS byte-exact (1.182 kata), live 200; revisi pra-tayang: Hamden→Hamdan, nama penulis 5×→2×, framing "catatan kuliah yang kamu kirim" dihapus; sesi 10 tuntas 3/3
 - 2026-12-15 · wiz · Jurnal Ana PPOP101 S10 (msg 22257, *Kenapa Kita Sering Hidup Seperti Robot Tanpa Jiwa?*) tayang 16:05 WIB setelah approve Sari; gate LOLOS, body == WS byte-exact (1.450 kata), live 200; Toby = anak kanon yang sama dengan 10 Nov (2/30 post); sisa PLDP 17 Des + PCPS 19 Des `draft: true`
 - 2026-12-14 · wiz · Ian's Notebook Ep031 (SKKNI) tayang 17:29 WIB, Ep032/033 masih draft
 - 2026-12-13 · wiz · Catatan Nik batch bagian B (Rab–Kam 16–17 Des) draft: #054 SD m11 *Kotak-Kotak Rapi di Lampiran…* (1.569 kata, seed D36, ws 1812/22250) dan #055 SIS m11 *Menjual Kemenangan di Bulan Pertama…* (1.726 kata, seed D37, ws 1813/22252); gate check-frontmatter 0 temuan, dua-duanya `draft: true` nunggu approve
