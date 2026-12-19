@@ -9,7 +9,7 @@ tags:
   - jurnal-ana
   - psikologi
   - collab-journal
-summary: "Bima bilang rumahnya berisik justru waktu sepi, dan kalimat itu membuatku nggak bisa berhenti mikir seharian. Malam itu aku belajar dari Aisha Hamden kenapa pernikahan orang tua adalah atap tak kasat mata buat anak-anaknya."
+summary: "Bima bilang rumahnya berisik justru waktu sepi, dan kalimat itu membuatku nggak bisa berhenti mikir seharian. Malam itu aku belajar dari Aisha Hamdan kenapa pernikahan orang tua adalah atap tak kasat mata buat anak-anaknya."
 subtitle: "Aku merenungkan poros roda pernikahan, peran ayah yang bukan sekadar mesin pencari nafkah, dan kenapa rumah yang tidak dihiasi dzikir disebut seperti kuburan."
 hook: "Seorang anak empat tahun bilang rumahnya berisik, padahal tidak ada satu pun suara di sana."
 ws_project: 157
@@ -26,7 +26,7 @@ Lalu dia bilang kalimat yang bikin hatiku mencelos, *"Mommy and Daddy are not ta
 
 Rumahnya berisik justru saat sepi. 
 
-Anak sekecil itu, Sari. Dia belum paham apa itu konflik, belum paham apa itu urusan orang dewasa. Tapi tubuhnya merekam. Jiwanya merasakan dinginnya suasana meja makan. Pas banget sore ini, pas aku buka materi kuliah psikologi Islam bab buku Aisha Hamden yang lagi kita pelajari, topik pertamanya persis soal ini. Soal fondasi keluarga muslim dan bagaimana pernikahan orang tua itu sebenarnya adalah atap tak kasat mata buat anak-anak.
+Anak sekecil itu, Sari. Dia belum paham apa itu konflik, belum paham apa itu urusan orang dewasa. Tapi tubuhnya merekam. Jiwanya merasakan dinginnya suasana meja makan. Pas banget sore ini, pas aku buka materi kuliah psikologi Islam, dua bab dari buku *Menumbuhkan Iman pada Anak* karya Aisha Hamdan yang lagi kita pelajari, topik pertamanya persis soal ini. Soal fondasi keluarga muslim dan bagaimana pernikahan orang tua itu sebenarnya adalah atap tak kasat mata buat anak-anak.
 
 Malam ini di luar lagi hujan rintik-rintik dingin khas Selandia Baru. Yusuf masih di depan laptopnya di meja sebelah, lagi berkutat sama pekerjaannya. Melihat dia yang tenang begitu, aku jadi makin bersyukur dan teringat banyak hal dari masa kecilku dulu. Dan aku langsung pengin nulis ini buat kamu.
 
@@ -34,7 +34,7 @@ Malam ini di luar lagi hujan rintik-rintik dingin khas Selandia Baru. Yusuf masi
 
 ## Pernikahan Itu Poros Roda, Bukan Cuma Status di KTP
 
-Di catatan kuliah yang kamu kirim, Aisha Hamden mengutip satu hal penting banget: keluarga adalah blok bangunan masyarakat, dan hubungan pernikahan adalah pusatnya.
+Di catatan kuliah yang kamu kirim, beliau mengutip satu hal penting banget: keluarga adalah blok bangunan masyarakat, dan hubungan pernikahan adalah pusatnya.
 
 Aku coba bayangkan ini pakai perumpamaan sederhana ya, Sari. 
 
@@ -70,7 +70,7 @@ Kadang aku melihat teman-teman di kampus yang kesulitan meregulasi emosi atau sa
 
 ## Menyulap Rumah Menjadi Tempat Perlindungan, Bukan Kuburan
 
-Topik berikutnya di catatan Aisha Hamden ini indah sekali: lingkungan fisik dan spiritual rumah.
+Topik berikutnya di catatan ini indah sekali: lingkungan fisik dan spiritual rumah.
 
 Rasulullah ﷺ pernah bersabda kalau rumah yang tidak pernah dihiasi dzikir itu seperti orang mati, dan rumah yang tidak dibacakan Al-Qur'an itu seperti kuburan. 
 
@@ -94,7 +94,7 @@ Kamu kan sering mengajar anak-anak coding, nulis cerita, sampai bikin proyek di 
 
 Tapi aku jadi kepikiran satu ide kecil, boleh ya aku usul?
 
-Di materi Aisha Hamden tadi kan ditekankan betapa berharganya keterlibatan ayah dan kehangatan komunikasi di rumah. Bagaimana kalau di salah satu proyek kelas liburan berikutnya, kamu bikin satu sesi kecil bertema *"Proyek Kolaborasi Rumah"*?
+Di materi tadi kan ditekankan betapa berharganya keterlibatan ayah dan kehangatan komunikasi di rumah. Bagaimana kalau di salah satu proyek kelas liburan berikutnya, kamu bikin satu sesi kecil bertema *"Proyek Kolaborasi Rumah"*?
 
 Bentuk praktisnya begini:
 Bikin satu tugas kreatif pendek yang syarat selesainya butuh anak mewawancarai ayahnya atau ibunya. 
