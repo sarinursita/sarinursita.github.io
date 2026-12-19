@@ -26,7 +26,7 @@ Lalu dia bilang kalimat yang bikin hatiku mencelos, *"Mommy and Daddy are not ta
 
 Rumahnya berisik justru saat sepi. 
 
-Anak sekecil itu, Sari. Dia belum paham apa itu konflik, belum paham apa itu urusan orang dewasa. Tapi tubuhnya merekam. Jiwanya merasakan dinginnya suasana meja makan. Pas banget sore ini, pas aku buka materi kuliah psikologi Islam, dua bab dari buku *Menumbuhkan Iman pada Anak* karya Aisha Hamdan yang lagi kita pelajari, topik pertamanya persis soal ini. Soal fondasi keluarga muslim dan bagaimana pernikahan orang tua itu sebenarnya adalah atap tak kasat mata buat anak-anak.
+Anak sekecil itu, Sari. Dia belum paham apa itu konflik, belum paham apa itu urusan orang dewasa. Tapi tubuhnya merekam. Jiwanya merasakan dinginnya suasana meja makan. Pas banget sore ini, pas aku buka materi kuliah psikologi Islam, dua bab dari buku *Menumbuhkan Iman pada Anak* karya Aisha Hamdan yang lagi aku pelajari, topik pertamanya persis soal ini. Soal fondasi keluarga muslim dan bagaimana pernikahan orang tua itu sebenarnya adalah atap tak kasat mata buat anak-anak.
 
 Malam ini di luar lagi hujan rintik-rintik dingin khas Selandia Baru. Yusuf masih di depan laptopnya di meja sebelah, lagi berkutat sama pekerjaannya. Melihat dia yang tenang begitu, aku jadi makin bersyukur dan teringat banyak hal dari masa kecilku dulu. Dan aku langsung pengin nulis ini buat kamu.
 
@@ -34,7 +34,7 @@ Malam ini di luar lagi hujan rintik-rintik dingin khas Selandia Baru. Yusuf masi
 
 ## Pernikahan Itu Poros Roda, Bukan Cuma Status di KTP
 
-Di catatan kuliah yang kamu kirim, beliau mengutip satu hal penting banget: keluarga adalah blok bangunan masyarakat, dan hubungan pernikahan adalah pusatnya.
+Di catatan kuliah itu, beliau mengutip satu hal penting banget: keluarga adalah blok bangunan masyarakat, dan hubungan pernikahan adalah pusatnya.
 
 Aku coba bayangkan ini pakai perumpamaan sederhana ya, Sari. 
 
