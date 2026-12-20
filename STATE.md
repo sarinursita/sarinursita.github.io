@@ -27,13 +27,14 @@ API, body == WS byte-exact), commit `f27a074`, live 200 di
 pembuka/pamungkas BERSIH. Murid: **Toby** (4 th, TK) — anak kanon yang sama dengan post 10 Nov (2/30 post),
 dipertahankan.
 
-**Ian's Notebook Ep033 tayang 18 Des 07:01 WIB** — *Mau Pamer Fitur Baru di Grup WA? Lempar Satu per Minggu
-Biar Murid Lu Nggak Pingsan* (adopsi bertahap / change management, ws chat 1802 / ws_msg 22230, 1.266 kata,
-versi WS = versi file, ratio 1.0000). Koreksi Sari sebelum tayang: `Budak Minecraft` → `Anak Kelas Minecraft`
-(kata Melayu yang di Indonesia berarti budak) + `lek` → `kalau` (file + WS satu PUT, commit `507a3da`), publish
-commit `7e90f39`, live 200 di `/blog/ians-notebook-033-rolling-fitur-wa-satu-per-minggu/`, subjudul baru
-terverifikasi ada di halaman live. `Wes, itu aja dulu` sengaja dibiarkan. **Queue kosong** — batch berikutnya
-Ep034 (testimoni alumni), Ep035, Ep036; jadwal 21/23/25 Des 2026, belum digenerate.
+**Ian's Notebook Ep034-036 antre (batch Minggu 20 Des 2026, Wiz).** Tiga draft `draft: true`, jadwal tayang
+21/23/25 Des 2026 05:00 WIB, nunggu approve Sari. Chat WS 1823/1824/1825, `ws_msg` 22308/22310/22312, body
+file == `normalize_body(ws)` (diverifikasi ketiganya). Model `sumopod/gemini/gemini-3.8-flash` — tingkat 1
+`gemini/models/gemini-3.6-flash` balas 503 di post 034, jadi 035-036 mulai dari tingkat 2 sesuai aturan
+fallback; DeepSeek tidak kepakai. Fix kecil di file + `POST /api/message/<id>` in-place: 034 `Anda`→`Bapak/Ibu`
++ `anak saya`→`anakku`; 035 `*Lek*`→`*Kalau*`; 036 bukaan tanpa `Sar,`, `Lek`×2 + `Kalo`→`Kalau`, `satu hukum
+besi` (dipakai 035) → `satu hal yang nggak bisa ditawar`. Karakter baru: **Tante Fenny** (walk-on pelanggan toko
+kain Papi, ep034, sudah dilog). Cast: 034 Ci Mel, 035 Kevin, 036 Mas Hendra.
 
 | Ep | Post | Tayang | Kata |
 |---|---|---|---|
@@ -45,11 +46,14 @@ Ep034 (testimoni alumni), Ep035, Ep036; jadwal 21/23/25 Des 2026, belum digenera
 | 031 | `ians-notebook-031-skkni-standar-industri-bootcamp` | 14 Des 17:29 | 1.138 |
 | 032 | `ians-notebook-032-difusi-inovasi-rogers` | 16 Des 07:13 | 1.178 |
 | 033 | `ians-notebook-033-rolling-fitur-wa-satu-per-minggu` | 18 Des 07:01 | 1.266 |
+| 034 | `ians-notebook-034-testimoni-alumni-mouth-marketing` | 21 Des (queue) | 1.419 |
+| 035 | `ians-notebook-035-skrip-satu-halaman-storyboard` | 23 Des (queue) | 1.308 |
+| 036 | `ians-notebook-036-mic-dulu-kamera-belakangan` | 25 Des (queue) | 1.236 |
 
-- Batch berikutnya = Ep034 (testimoni alumni), Ep035, Ep036; jadwal 21/23/25 Des 2026.
-- Kevin istirahat di batch 031-033 (dia dipakai di 026, 028, 029); Mas Hendra muncul di ketiganya.
+- Queue sekarang = batch 034-036 (21/23/25 Des 2026), nunggu approve; Ep037 berikutnya masih di spec tekpen.
+- Rotasi cast batch 034-036: 034 Ci Mel, 035 Kevin (balik setelah istirahat di 031-033), 036 Mas Hendra.
 
-Last session: 2026-12-18 · wiz · Ian's Notebook Ep033 (rolling fitur WA) tayang 07:01 WIB setelah koreksi `Budak Minecraft`→`Anak Kelas Minecraft` + `lek`→`kalau` (file + WS satu PUT); queue kosong, Ep034-036 (21/23/25 Des) belum digenerate
+Last session: 2026-12-20 · wiz · Ian's Notebook batch Ep034-036 digenerate (draft: true, tayang 21/23/25 Des); model sumopod gemini 3.8 Flash (tier 1 503), karakter baru Tante Fenny, queue terisi 3 post
 
 **Catatan Nik m09: #042-#046 sudah tayang semua (4 Des 2026).**
 
