@@ -4,6 +4,19 @@
 
 ## Now
 
+**Jurnal Ana batch sesi 11 digenerate (Minggu 20 Des 2026, Wiz).** Tiga draft `draft: true`, gate LOLOS 3/3,
+pembuka/pamungkas BERSIH 3/3, body == WS byte-exact 3/3 (`verify-body-vs-ws.py` EQUAL: True). Model
+`gemini/models/gemini-3.6-flash` (key Gemini Sari, biaya 0), fallback tidak kepakai.
+- PPOP101 S11 (Sel 22 Des) *Kenapa Anak-Anak Suka Breakdown Saat Melihat Hal Baru? (Dan Rahasia Otak Manusia
+  Menurut Islam)*, 1.231 kata, chat 1838 / ws_msg 22344, murid Toby (kanon).
+- PLDP101 S11 (Kam 24 Des) *Kenapa Usia 20-an Terasa Seperti Rumah yang Belum Selesai Dibangun?*, 1.527 kata,
+  chat 1839 / ws_msg 22347, kasus Fikri (walk-on, nama baru).
+- PCPS101 S11 (Sab 26 Des) *Kenapa Anak Penurut Belum Tentu Hasil Pengasuhan yang Sukses?*, 1.409 kata,
+  chat 1840 / ws_msg 22348, kasus anak 4 th tanpa nama.
+- Edit surgical (WS in-place + file blog + arsip): pembuka cuaca dibuang 3/3, "Mbak Sari" → "Sari"/"kamu"
+  (37 sebutan), PLDP "Auckland" dihapus (kanon = Wellington), "kampus Western" → "kampusku", 2 em dash →
+  koma, "Rasullullah" → "Rasulullah". **Belum tayang** — nunggu "gas" Sari (flip `draft: false` satu baris).
+
 **Jurnal Ana PCPS101 S10 tayang 20 Des** (publish setelah Sari approve, `date` field tetap slot
 `2026-12-19T08:15:00+07:00`). Post *Kenapa Anak Kecil Bisa Tahu Rumah Kita Sedang 'Mendung'?* (ws_msg 22261,
 1.182 kata API, body == WS byte-exact), live 200 di
@@ -53,7 +66,7 @@ kain Papi, ep034, sudah dilog). Cast: 034 Ci Mel, 035 Kevin, 036 Mas Hendra.
 - Queue sekarang = batch 034-036 (21/23/25 Des 2026), nunggu approve; Ep037 berikutnya masih di spec tekpen.
 - Rotasi cast batch 034-036: 034 Ci Mel, 035 Kevin (balik setelah istirahat di 031-033), 036 Mas Hendra.
 
-Last session: 2026-12-20 · wiz · Catatan Nik batch B (Rab–Kam 23–24 Des) draft: #059 SD m12 (1.718 kata, seed D41, ws 1836/22341) dan #060 SIS m12 (1.650 kata, seed D42, ws 1837/22342), gate 0 temuan, dua-duanya nunggu approve
+Last session: 2026-12-20 · wiz · Catatan Nik batch C (Jumat 25 Des) draft: #061 Metpen m12 (1.735 kata, seed D43, ws 1842/22352), gate 0 temuan, nunggu approve
 
 **Catatan Nik batch A (Sen–Sel 21–22 Des 2026, Wiz).** Dua draft `draft: true` nunggu approve, model
 `gemini/models/gemini-3.6-flash` (biaya 0, fallback tidak kepakai), gate `check-frontmatter` 0 temuan,
@@ -73,6 +86,13 @@ body file == WS msg (revisi Wiz dikirim ulang sebagai pesan model, ws_msg sudah 
 - #060 SIS m12 (Kam 24 Des) *Menjumlahkan Delapan Puluh Lima Juta Rupiah dengan Angka Empat Koma Lima di
   Lantai Dua Puluh Delapan*, 1.650 kata, seed D42, chat 1837 / ws_msg 22342. Vina, Aris, Dylan sebut lewat.
 - D41–D42 ditulis Wiz (antrean §4a habis) lalu ditandai terpakai; tak ada karakter baru.
+
+**Catatan Nik batch C (Jumat 25 Des 2026, Wiz).** Satu draft `draft: true` nunggu approve, model
+`gemini/models/gemini-3.6-flash` (biaya 0, fallback tidak kepakai), gate `check-frontmatter` 0 temuan,
+body file == WS msg (revisi Wiz di-POST in-place ke msg 22352, id tidak berubah):
+- #061 Metpen m12 (Jum 25 Des) *Angka Merah Tiga Puluh Empat Persen dan Sulap Sinonim di Lantai Dua Puluh
+  Delapan*, 1.735 kata, seed D43, chat 1842 / ws_msg 22352. Vina, Aris; Bram cuma sebut lewat.
+- Antrean §4a habis (D1–D42 semua terpakai) → D43 ditulis Wiz lalu ditandai terpakai; tak ada karakter baru.
 
 **Catatan Nik m09: #042-#046 sudah tayang semua (4 Des 2026).**
 
@@ -137,6 +157,7 @@ Situs sekarang di **https://sarinursita.my.id** (GitHub Pages, workflow `deploy.
 
 ## Last session
 
+- 2026-12-20 · wiz · Catatan Nik batch C (Jumat 25 Des) draft: #061 Metpen m12 *Angka Merah Tiga Puluh Empat Persen dan Sulap Sinonim di Lantai Dua Puluh Delapan* (1.735 kata, seed D43, ws 1842/22352); gate check-frontmatter 0 temuan; antrean §4a habis → D43 ditulis Wiz
 - 2026-12-20 · wiz · Catatan Nik batch A (Sen–Sel 21–22 Des) draft: #057 SSAD m12 *Janji Vina di Lantai 28…* (1.400 kata, seed D39, ws 1826/22315) dan #058 IAI m12 *Tiga Ribu Foto Kamar Mandi Miring…* (1.517 kata, seed D40, ws 1827/22318); gate check-frontmatter 0 temuan; antrean §4a habis → D39–D40 ditulis Wiz; karakter baru Pak Budi
 - 2026-12-20 · wiz · Jurnal Ana PCPS101 S10 (msg 22261, *Kenapa Anak Kecil Bisa Tahu Rumah Kita Sedang 'Mendung'?*) tayang setelah approve Sari; gate LOLOS, body == WS byte-exact (1.182 kata), live 200; revisi pra-tayang: Hamden→Hamdan, nama penulis 5×→2×, framing "catatan kuliah yang kamu kirim" dihapus; sesi 10 tuntas 3/3
 - 2026-12-15 · wiz · Jurnal Ana PPOP101 S10 (msg 22257, *Kenapa Kita Sering Hidup Seperti Robot Tanpa Jiwa?*) tayang 16:05 WIB setelah approve Sari; gate LOLOS, body == WS byte-exact (1.450 kata), live 200; Toby = anak kanon yang sama dengan 10 Nov (2/30 post); sisa PLDP 17 Des + PCPS 19 Des `draft: true`
