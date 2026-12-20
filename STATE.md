@@ -53,7 +53,7 @@ kain Papi, ep034, sudah dilog). Cast: 034 Ci Mel, 035 Kevin, 036 Mas Hendra.
 - Queue sekarang = batch 034-036 (21/23/25 Des 2026), nunggu approve; Ep037 berikutnya masih di spec tekpen.
 - Rotasi cast batch 034-036: 034 Ci Mel, 035 Kevin (balik setelah istirahat di 031-033), 036 Mas Hendra.
 
-Last session: 2026-12-20 · wiz · Catatan Nik batch A (Sen–Sel 21–22 Des) draft: #057 SSAD m12 (1.400 kata, seed D39, ws 1826/22315) dan #058 IAI m12 (1.517 kata, seed D40, ws 1827/22318), gate 0 temuan, dua-duanya nunggu approve
+Last session: 2026-12-20 · wiz · Catatan Nik batch B (Rab–Kam 23–24 Des) draft: #059 SD m12 (1.718 kata, seed D41, ws 1836/22341) dan #060 SIS m12 (1.650 kata, seed D42, ws 1837/22342), gate 0 temuan, dua-duanya nunggu approve
 
 **Catatan Nik batch A (Sen–Sel 21–22 Des 2026, Wiz).** Dua draft `draft: true` nunggu approve, model
 `gemini/models/gemini-3.6-flash` (biaya 0, fallback tidak kepakai), gate `check-frontmatter` 0 temuan,
@@ -63,6 +63,16 @@ body file == WS msg (revisi Wiz dikirim ulang sebagai pesan model):
 - #058 IAI m12 (Sel 22 Des) *Tiga Ribu Foto Kamar Mandi Miring dan Halusinasi Angka Sembilan Puluh Empat
   Persen*, 1.517 kata, seed D40, chat 1827 / ws_msg 22318.
 - Antrean §4a habis (D1–D38 semua terpakai); D39–D40 ditulis Wiz lalu ditandai terpakai.
+
+**Catatan Nik batch B (Rab–Kam 23–24 Des 2026, Wiz).** Dua draft `draft: true` nunggu approve, model
+`gemini/models/gemini-3.6-flash` (biaya 0, fallback tidak kepakai), gate `check-frontmatter` 0 temuan,
+body file == WS msg (revisi Wiz dikirim ulang sebagai pesan model, ws_msg sudah menunjuk pesan revisi):
+- #059 SD m12 (Rab 23 Des) *Slide Deck Konferensi Tech dan Fantasi Arsitektur Tanpa Biaya di Lantai 28*,
+  1.718 kata, seed D41, chat 1836 / ws_msg 22341. Vina, Aris; Bram cuma sebut lewat ("masih di kepalanya
+  Mas Senior yang udah resign").
+- #060 SIS m12 (Kam 24 Des) *Menjumlahkan Delapan Puluh Lima Juta Rupiah dengan Angka Empat Koma Lima di
+  Lantai Dua Puluh Delapan*, 1.650 kata, seed D42, chat 1837 / ws_msg 22342. Vina, Aris, Dylan sebut lewat.
+- D41–D42 ditulis Wiz (antrean §4a habis) lalu ditandai terpakai; tak ada karakter baru.
 
 **Catatan Nik m09: #042-#046 sudah tayang semua (4 Des 2026).**
 
