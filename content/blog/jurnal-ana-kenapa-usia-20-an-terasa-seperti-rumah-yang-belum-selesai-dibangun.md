@@ -1,5 +1,5 @@
 ---
-title: "Jurnal Ana: Menemukan Diri di Antara Kebebasan dan Kebingungan"
+title: "Jurnal Ana: Kenapa Usia 20-an Terasa Seperti Rumah yang Belum Selesai Dibangun?"
 date: 2026-12-24T08:15:00+07:00
 draft: true
 author: "Ana"
