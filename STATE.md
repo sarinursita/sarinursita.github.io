@@ -4,6 +4,23 @@
 
 ## Now
 
+**Jurnal Ana batch sesi 12 digenerate (Minggu 27 Des 2026, Wiz).** Tiga draft `draft: true`, gate LOLOS 3/3,
+pembuka/pamungkas BERSIH 3/3, body == WS byte-exact 3/3 (`verify-body-vs-ws.py` EQUAL: True). Model:
+PPOP + PLDP `gemini/models/gemini-3.6-flash` (biaya 0); **PCPS tier 1 balas 503 → tier 2
+`sumopod/gemini/gemini-3.8-flash`**, DeepSeek tidak kepakai.
+- PPOP101 S12 (Sel 29 Des) *Saat Otak Kita Capek Berpikir, Kenapa Hati yang Malah Terasa Sesak?*, 1.390 kata,
+  chat 1861 / ws_msg 22423, murid **Raka** (TK, nama baru).
+- PLDP101 S12 (Kam 31 Des) *Kenapa Makin Dewasa, Kita Malah Makin Pengen Berbagi?*, 1.309 kata,
+  chat 1862 / ws_msg 22425, kasus **Miss Claire** (rekan guru kanon) burnout.
+- PCPS101 S12 (Sab 2 Jan 2027) *Saat Rumah Retak dan Dapur Dingin: Catatan Kecil tentang Anak yang
+  Tertinggal*, 1.528 kata, chat 1863 / ws_msg 22428, murid **Daffa** (TK, nama baru).
+- Edit surgical (WS in-place + file blog + arsip): pembuka cuaca → cold open 3/3, "Mbak"/"Mbak Sari" →
+  "Sari"/"kamu" (PPOP 21×, PLDP 19×, PCPS 17×), PLDP `catatannya Andika`/H1 `Jurnal Ana:` di body/`Mas Yusuf`/
+  `Miss Emma` dibereskan, PPOP `Christchurch` → `Wellington` + em dash 3× dibuang, PCPS `Universitas Princeton`
+  → `sebuah universitas di Amerika`, `Leo` → `Raka` (PPOP) / `Daffa` (PCPS). **Belum tayang** — nunggu "gas"
+  Sari (flip `draft: false` satu baris). Sesi 11 (22/24/26 Des) juga masih `draft: true`.
+
+
 **Jurnal Ana batch sesi 11 digenerate (Minggu 20 Des 2026, Wiz).** Tiga draft `draft: true`, gate LOLOS 3/3,
 pembuka/pamungkas BERSIH 3/3, body == WS byte-exact 3/3 (`verify-body-vs-ws.py` EQUAL: True). Model
 `gemini/models/gemini-3.6-flash` (key Gemini Sari, biaya 0), fallback tidak kepakai.
