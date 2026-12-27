@@ -83,7 +83,7 @@ kain Papi, ep034, sudah dilog). Cast: 034 Ci Mel, 035 Kevin, 036 Mas Hendra.
 - Queue sekarang = batch 034-036 (21/23/25 Des 2026), nunggu approve; Ep037 berikutnya masih di spec tekpen.
 - Rotasi cast batch 034-036: 034 Ci Mel, 035 Kevin (balik setelah istirahat di 031-033), 036 Mas Hendra.
 
-Last session: 2026-12-20 · wiz · Catatan Nik batch C (Jumat 25 Des) draft: #061 Metpen m12 (1.735 kata, seed D43, ws 1842/22352), gate 0 temuan, nunggu approve
+Last session: 2026-12-27 · wiz · Catatan Nik batch C (Jumat 1 Jan 2027) draft: #066 Metpen m13 (1.930 kata, seed D48, ws 1865/22435), model sumopod gemini-3.8-flash (tier 1 503), gate 0 temuan, nunggu approve
 
 **Catatan Nik batch A (Sen–Sel 21–22 Des 2026, Wiz).** Dua draft `draft: true` nunggu approve, model
 `gemini/models/gemini-3.6-flash` (biaya 0, fallback tidak kepakai), gate `check-frontmatter` 0 temuan,
@@ -110,6 +110,15 @@ body file == WS msg (revisi Wiz di-POST in-place ke msg 22352, id tidak berubah)
 - #061 Metpen m12 (Jum 25 Des) *Angka Merah Tiga Puluh Empat Persen dan Sulap Sinonim di Lantai Dua Puluh
   Delapan*, 1.735 kata, seed D43, chat 1842 / ws_msg 22352. Vina, Aris; Bram cuma sebut lewat.
 - Antrean §4a habis (D1–D42 semua terpakai) → D43 ditulis Wiz lalu ditandai terpakai; tak ada karakter baru.
+
+**Catatan Nik batch C (Jumat 1 Jan 2027, Wiz).** Satu draft `draft: true` nunggu approve, model
+`sumopod/gemini/gemini-3.8-flash` (tier 1 `gemini/models/gemini-3.6-flash` balas 503 di percobaan pertama →
+jatuh ke tier 2, DeepSeek tidak kepakai, biaya bukan 0 tapi tambahan), gate `check-frontmatter` 0 temuan,
+body file == WS msg:
+- #066 Metpen m13 (Jum 1 Jan 2027) *Proposal Jam Dua Pagi, Kotak-Kotak Bisu, dan Lembar Pengesahan Bodong di
+  Lantai Dua Puluh Delapan*, 1.930 kata, seed D48, chat 1865 / ws_msg 22435. Vina, Aris; tak ada karakter baru.
+- Antrean §4a habis (D1–D47 semua terpakai) → D48 ditulis Wiz lalu ditandai terpakai; percobaan 1 (chat 1864,
+  1.185 kata) dan permintaan perpanjangannya dibuang karena melenceng.
 
 **Catatan Nik m09: #042-#046 sudah tayang semua (4 Des 2026).**
 
@@ -174,6 +183,7 @@ Situs sekarang di **https://sarinursita.my.id** (GitHub Pages, workflow `deploy.
 
 ## Last session
 
+- 2026-12-27 · wiz · Catatan Nik batch C (Jumat 1 Jan 2027) draft: #066 Metpen m13 *Proposal Jam Dua Pagi, Kotak-Kotak Bisu, dan Lembar Pengesahan Bodong di Lantai Dua Puluh Delapan* (1.930 kata, seed D48, ws 1865/22435); model sumopod gemini-3.8-flash (tier 1 503), gate check-frontmatter 0 temuan; antrean §4a habis → D48 ditulis Wiz
 - 2026-12-20 · wiz · Catatan Nik batch C (Jumat 25 Des) draft: #061 Metpen m12 *Angka Merah Tiga Puluh Empat Persen dan Sulap Sinonim di Lantai Dua Puluh Delapan* (1.735 kata, seed D43, ws 1842/22352); gate check-frontmatter 0 temuan; antrean §4a habis → D43 ditulis Wiz
 - 2026-12-20 · wiz · Catatan Nik batch A (Sen–Sel 21–22 Des) draft: #057 SSAD m12 *Janji Vina di Lantai 28…* (1.400 kata, seed D39, ws 1826/22315) dan #058 IAI m12 *Tiga Ribu Foto Kamar Mandi Miring…* (1.517 kata, seed D40, ws 1827/22318); gate check-frontmatter 0 temuan; antrean §4a habis → D39–D40 ditulis Wiz; karakter baru Pak Budi
 - 2026-12-20 · wiz · Jurnal Ana PCPS101 S10 (msg 22261, *Kenapa Anak Kecil Bisa Tahu Rumah Kita Sedang 'Mendung'?*) tayang setelah approve Sari; gate LOLOS, body == WS byte-exact (1.182 kata), live 200; revisi pra-tayang: Hamden→Hamdan, nama penulis 5×→2×, framing "catatan kuliah yang kamu kirim" dihapus; sesi 10 tuntas 3/3
